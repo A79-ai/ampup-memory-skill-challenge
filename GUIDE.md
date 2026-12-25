@@ -2,7 +2,7 @@
 
 ## Your first hour
 
-1. Follow [Set up](README.md#set-up) and run `python score.py --no-memory`. **It prints nothing for about 4 minutes.** That's normal.
+1. Follow [Set up](README.md#set-up) and run `python score.py --no-memory`.
 2. While it runs, read `memory.py` and one family in [TASKS.md](TASKS.md).
 3. Run `python score.py "starter"`.
 4. Look at what failed, as shown below.
@@ -10,20 +10,18 @@
 
 ## Read the failures
 
-`mistakes.json` holds every failed try and is large, so print a summary first:
+Start with `mistakes.md`. It lists each failed task once, with the checks it failed and the start of the advice your code gave.
+
+`mistakes.json` has the full record of every failed try, and it's large. To see what the agent did on one task:
 
 ```bash
 python -c "
 import json
-for m in json.load(open('mistakes.json')):
-    print(m['id'], m['task'])
-    for c in m['checks']:
-        if not c['passed']: print('   ', c['check'], '-', c['message'][:120] or 'no message')
+print(next(m['transcript'] for m in json.load(open('mistakes.json')) if m['task'] == 'implicit-fact-check'))
 "
 ```
 
-Each entry also has `advice` (what your code told the agent) and `transcript` (what the agent did). Some checks have a name and no
-message, so work out the reason from the transcript.
+Some checks have only a name, so work out the reason from what the agent did.
 
 Then sort each failure into one of three groups:
 

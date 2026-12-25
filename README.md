@@ -40,8 +40,8 @@ python score.py --no-memory      # the score to beat first
 python score.py "starter"        # memory.py as it comes
 ```
 
-A run takes about 5 to 10 minutes, prints nothing until it's done, and costs about $0.35 to $0.60. Failed tasks go to `mistakes.json`, with what the agent did and
-which checks it failed. Every run is logged in `experiments.csv`.
+A run takes about 5 to 10 minutes and costs about $0.35 to $0.60. It prints a line as each try finishes. Afterwards, read
+`mistakes.md` for why tasks failed, and `mistakes.json` for everything the agent did. Every run is logged in `experiments.csv`.
 
 ## Scores to beat
 
@@ -55,7 +55,7 @@ Hidden exam, Claude Haiku 5.5, December 2026: 12 tasks, five tries each, one run
 | `memory.py` an AI improved over eight scored tries | 40% |
 
 An agent told exactly which checks it had failed passed 47% (three tries per task), so treat that as a rough ceiling.
-You only see the practice exam, where no memory and the starter pass 19% to 26%. Scores move by several points from run to
+You only see the practice exam, where no memory and the starter pass 19% to 28%. Scores move by several points from run to
 run, so repeat a small gain before you trust it.
 
 ## Rules

@@ -4,7 +4,7 @@ set -e
 cd "$(dirname "$0")"
 VERSION=fcdfd51117de33375417d1e4c3085c9136a9490b
 if [ ! -d tasks ]; then
-  curl -fsSL "https://github.com/A79-ai/skillevolbench-2.0/archive/$VERSION.tar.gz" | tar xz
+  curl -fsSL "https://github.com/A79-ai/skillevolbench-2.0/archive/$VERSION.tar.gz" | tar xzm  # m: dated today, so a clean-up of old files leaves them alone
   mv "skillevolbench-2.0-$VERSION/benchmark/tasks" tasks
   rm -rf "skillevolbench-2.0-$VERSION"
 fi
