@@ -1,26 +1,49 @@
 # For faculty
 
-## Before the course
+You set this up once, teams work on their own laptops for about seven weeks, and then you grade one file per team.
 
-- **Get `practice_hidden.json` from AmpUp.** It holds the hidden families' practice runs. Put it in your own copy of this folder and
-  don't share it with students.
-- **Decide who provides the model key.** A practice score costs about $0.35 to $0.60. Give each team its own key with a spending limit.
-- **Do a trial run** on a laptop like your students' own.
+There are two exams. Students score themselves on the **practice exam** as often as they like. You grade on the **hidden exam**, which
+uses kinds of task they haven't seen, so it shows whether their memory works on something new.
 
-## Grade a team
+## 1. Before the course (about an hour)
 
-Teams hand in only `memory.py`. From your own clean copy, with the three `LLM_` settings from the README:
+1. Follow [Set up](README.md#set-up), as a student would. Keep this copy for grading.
+2. Ask AmpUp for `practice_hidden.json` and put it in that folder. Don't share it with students.
+3. Check that grading works by running `python grade.py memory.py` on the starter file. We got 25%.
+4. Decide who pays for model calls, and give each team its own key with a spending limit. A practice score costs about $0.35 to $0.60,
+   so $15 covers at least 25 of them.
 
-```bash
-python grade.py path/to/memory.py
-```
+## 2. During the course (weeks 5 to 11)
 
-It learns from the hidden families' practice runs, then sits their exam: 12 tasks, five tries each. One run varies by several points,
-so run close results again.
+Students work from [GUIDE.md](GUIDE.md). You collect:
 
-## Suggested marks
+| Week | What each team hands in |
+|---|---|
+| 5 | Two practice scores: no memory and the starter |
+| 6 | A table of why the agent fails |
+| 10 | `experiments.csv`, with at least 12 tries |
+| 11 | Which of their changes made the difference |
 
-| Part | Marks |
+## 3. Grade the hidden exam (week 12)
+
+1. Collect each team's `memory.py`. You need nothing else from them.
+2. Read it for anything written for one specific task.
+3. In your grading copy, set the three `LLM_` values from the README, then run:
+
+   ```bash
+   python grade.py path/to/memory.py
+   ```
+
+It learns from the hidden practice runs, then sits 12 tasks five times each, and prints a score such as `24 of 60 = 40%`. Allow about 10
+minutes and $1 per run. Scores vary, so grade each team twice and use the average.
+
+The next run overwrites `mistakes.md`, which lists the failures. Save a copy for each team, as you'll need it for the viva.
+
+## 4. Final marks (weeks 13 to 15)
+
+In the viva, pick a failed task and ask the team to change their code to fix it. Use the copy of `mistakes.md` you saved.
+
+| Part | Suggested marks |
 |---|---|
 | Experiment log | 30 |
 | Hidden exam score | 25 |
@@ -28,7 +51,7 @@ so run close results again.
 | Viva | 15 |
 | Report | 10 |
 
-Beating 25% clearly shows that the memory works. Treat 40% as the stretch goal, since about 47% is the rough ceiling.
+No memory scores 25%, so a clear gain over that shows the memory works. Treat 40% as the stretch goal: about 47% is the rough ceiling.
 
 ## What stops cheating, and what doesn't
 
@@ -37,9 +60,9 @@ Beating 25% clearly shows that the memory works. Treat 40% as the stretch goal, 
 | Editing the scorer or agent | You grade with your own copy |
 | Reading tests, files or the key from `memory.py` | It runs in Docker with no network, no files and no key |
 | The agent reading the tests | They're copied in only after it stops |
-| Advice written by hand for known tasks | The hidden exam uses other families |
-| Looking up the hidden tasks | **Not blocked.** The benchmark is public, so read the code for anything written for one task |
-| Handing in code they don't understand | The viva: pick a failed task and ask for a change |
+| Advice written by hand for known tasks | The hidden exam uses other kinds of task |
+| Looking up the hidden tasks | **Not blocked.** The benchmark is public, which is why you read the code |
+| Handing in code they don't understand | The viva |
 
 ## Not tested yet
 
