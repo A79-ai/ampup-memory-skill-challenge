@@ -1,0 +1,7 @@
+tasks/
+learned/
+store/
+mistakes.json
+.venv/
+__pycache__/
+practice_hidden.json
