@@ -39,7 +39,7 @@ Hidden exam, Claude Haiku 5.5, December 2026: 12 tasks, five tries each, one run
 | `memory.py` an AI improved over eight scored tries | 40% |
 
 An agent told exactly which checks it had failed passed 47% (three tries per task), so treat that as a rough ceiling.
-You only see the practice exam, where no memory and the starter also pass about 25%. Scores move by several points from run to
+You only see the practice exam, where no memory and the starter pass 19% to 26%. Scores move by several points from run to
 run, so repeat a small gain before you trust it.
 
 ## Rules
