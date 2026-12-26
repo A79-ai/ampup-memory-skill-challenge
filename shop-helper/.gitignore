@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+log.json
+mistakes.md
+experiments.csv
+hidden.json
+private/

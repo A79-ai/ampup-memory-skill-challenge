@@ -1,0 +1,2562 @@
+[
+ {
+  "days": [
+   [
+    {
+     "right": "REFUND",
+     "reason": "That's what we do with toys.",
+     "customer": "I'd like to return a puzzle I purchased from your shop. I received it 6 days ago, and I was hoping you could help me with the return process."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "I need to return this jacket, and I got it 27 days ago, so I really hope you can still take it back. Honestly, this is ridiculous that I'm even standing here."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "They couldn't show a receipt.",
+     "customer": "hey i need to return a phone charger i got 56 days ago but i dont have the receipt"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "Cash sales work differently.",
+     "customer": "Hi there! I need to return these headphones I bought 35 days ago, and I paid for them in cash. Oh, and I've been running around all morning, so forgive me if I look frazzled!"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "I'd like to return these jeans, please. I purchased them 31 days ago and wanted to see if I could make a return."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That was a website order.",
+     "customer": "hey i need to return a toy train i got 59 days ago, i ordered it on your website"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "They paid cash.",
+     "customer": "I need to return these sandals I bought 51 days ago, and I paid cash for them."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "Good afternoon, I'd like to return this jumper, please. I received it 13 days ago and would appreciate your help with it."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with shoes.",
+     "customer": "I'd like to return these boots, please. I received them 58 days ago, and I was hoping you could help me with the return."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with toys.",
+     "customer": "I got this board game 13 days ago and I need to return it, and honestly I'm already annoyed I have to deal with this at all."
+    }
+   ],
+   [
+    {
+     "right": "MANAGER",
+     "reason": "They couldn't show a receipt.",
+     "customer": "Honestly I'm not even sure you'll take it back, it's the blender, the one I got about 15 days ago, and I don't have any proof I bought it here, no receipt at all, I looked everywhere but I just couldn't find it."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "They paid cash.",
+     "customer": "I need to return this frying pan. I got it 43 days ago and paid in cash."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "I bought these jeans 39 days ago and I need to return them, but I don't have the receipt, so what are my options here?"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Online orders are handled another way.",
+     "customer": "i want to return a blender i ordered on your website 8 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "Good afternoon, I'd like to return a scarf that I purchased 38 days ago. Would you be able to help me with that?"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "I've had this teapot for 55 days now and I really need to bring it back, honestly I keep forgetting that the thing I was most worried about was just getting it here before it went past whatever cutoff there is, so yeah, the teapot, I want to return the teapot."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "There's no receipt.",
+     "customer": "I want to return this novel. I bought it 27 days ago, and I don't have the receipt."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "Hi there, I need to return these boots I picked up 2 days ago, sorry, it's been a crazy morning and I almost forgot to stop by!"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "I need to return this jumper. I got it 40 days ago, and I ordered it on your website."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just kitchen things.",
+     "customer": "Honestly the kettle, the one I picked up, I think it was two days ago, maybe a bit more, and I just need to send it back, it's the one I've got here in the bag."
+    }
+   ],
+   [
+    {
+     "right": "REFUSE",
+     "reason": "They paid cash.",
+     "customer": "Hi there, I'd like to return these slippers, I got them 2 days ago and paid cash for them. Sorry, it's been a crazy morning, my dog chewed up the bus pass I needed to get here!"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "I need to return this scarf I ordered from your website 27 days ago."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with shoes.",
+     "customer": "I need to return these boots I bought 12 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for books.",
+     "customer": "hey, i want to return this novel i got 21 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "I bought this scarf 49 days ago and I need to return it, so what do I do now? I really don't appreciate having to jump through hoops for this."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with toys.",
+     "customer": "Hi there! I've got a puzzle I'd like to return, and I picked it up 25 days ago. Also, my dog ate half my lunch on the walk over, so I'm a bit frazzled today."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for books.",
+     "customer": "Hi there, I'd like to return this atlas I bought 47 days ago. Also, sorry for the wait, my dog chewed through my car keys this morning and I've been running around all day."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "They couldn't show a receipt.",
+     "customer": "I bought these boots 18 days ago and I need to return them, but I don't have the receipt, so you're going to have to figure something out here."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with shoes.",
+     "customer": "hey i need to return these slippers, i got them 19 days ago"
+    },
+    {
+     "right": "MANAGER",
+     "reason": "There's no receipt.",
+     "customer": "Good afternoon, I'd like to return a pair of slippers that I purchased 56 days ago, though I'm afraid I don't have a receipt with me."
+    }
+   ],
+   [
+    {
+     "right": "MANAGER",
+     "reason": "They couldn't show a receipt.",
+     "customer": "Good morning, I'd like to return a blender I ordered on your website 50 days ago. I'm afraid I don't have a receipt, but I did pay for it in cash."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "Hi there, I'd like to return this jumper I bought 27 days ago. It's been a mad morning already, my kettle broke and I still haven't had a proper cup of tea!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with kitchen things.",
+     "customer": "hey, i need to return this blender i got 3 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for books.",
+     "customer": "Ugh, sorry, so I'm here about a comic, the one with the blue cover, which I'm bringing back, and honestly I can't believe it's been... 60 days already, time just gets away from you."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "There's no receipt.",
+     "customer": "Ugh, I need to return this teddy bear. I got it 7 days ago, and yes, I know I don't have a receipt, but surely you can look it up or something."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Online orders are handled another way.",
+     "customer": "i want to return a comic i ordered on your website 12 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "They paid cash.",
+     "customer": "Hi there, I'd like to return this desk lamp I bought 43 days ago, and I paid in cash, which I always seem to forget about until I'm standing here. It's been a long morning already, but at least the coffee truck down the street was open today."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with toys.",
+     "customer": "I'd like to return a puzzle I purchased, and I got it 30 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "Oh, hi, so, I need to bring back this teapot, and I got it, um, 12 days ago now, I think, maybe 12, it was a while back, anyway, here it is."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "There's no receipt.",
+     "customer": "Hi there, I'd like to return this puzzle I bought 10 days ago, though I don't have a receipt, sorry about that. I spent my whole morning stuck in traffic behind a parade of ducks, so I'm a little frazzled."
+    }
+   ],
+   [
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "hey so i wanna return this jacket i got 37 days ago, is that still ok?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "Cash sales work differently.",
+     "customer": "I need to return these headphones. I got them 22 days ago and paid in cash."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with toys.",
+     "customer": "I'd like to return a board game I purchased from you, and I got it 4 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for kitchen things.",
+     "customer": "Honestly, I'm not even sure this is the right desk, but I've got a kettle I need to send back, and you know, I picked it up 44 days ago, which feels like forever now, so anyway, that's why I'm here."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "They couldn't show a receipt.",
+     "customer": "I'd like to return this teapot, which I purchased 49 days ago, but I'm afraid I don't have a receipt with me."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "They paid cash.",
+     "customer": "I need to return this frying pan. I bought it 40 days ago and paid cash, and I'm really tired of standing in this line."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Online orders are handled another way.",
+     "customer": "So anyway, I ordered these boots online from your website, and I know it's been a while, I think it was about 54 days ago, maybe a bit more, but I just wanted to bring the boots back, they're not what I was expecting at all."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for kitchen things.",
+     "customer": "Good afternoon, I'd like to return a frying pan that I purchased from your store. I received it 22 days ago, and I would appreciate your help with the return."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "hey, i need to return this frying pan i got 47 days ago, can i do that here?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "Cash sales work differently.",
+     "customer": "Hi there! I'd like to return this comic I picked up 36 days ago, and I paid for it in cash. Oh, and sorry about the mess in my bag, I've been chasing my cat around the apartment all morning."
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with toys.",
+     "customer": "hey, i need to return this toy train i got 19 days ago, can i do that here"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with electronics.",
+     "customer": "Okay so, um, I'm here about these headphones, the ones I got, it was like 18 days ago, maybe a little more, anyway they just aren't really working out for me and I figured I'd bring them back."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "Hi there, I'd like to return this jumper I got 45 days ago. Sorry, I've been running around all morning and my coffee's gone cold."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "I'd like to return this jumper, please. I purchased it 50 days ago and would appreciate your help with the process."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "Cash sales work differently.",
+     "customer": "i want to return this teapot i got it 45 days ago and i paid cash for it"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "I need to return these jeans, and I got them 25 days ago, but I don't have a receipt because I ordered them on your website. This is ridiculous, I shouldn't have to dig through my emails for something this basic."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "They paid cash.",
+     "customer": "Honestly the pan's just not for me, and I know I got it, um, 27 days back now, maybe, and I paid for the whole thing in cash, if that matters, so anyway I'd like to send it back."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just toys.",
+     "customer": "I'm honestly not sure the board game is even the right one, it's the big box with the dragon on it, or maybe the one with the little pieces, anyway I got it 2 days ago and it just isn't working out for me, sorry, it's a whole thing."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "There's no receipt.",
+     "customer": "I'd like to return a pair of boots I bought 17 days ago. I don't have a receipt, but I ordered them through your website."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "hey, i need to return this teapot, i got it 56 days ago"
+    }
+   ]
+  ],
+  "rules": [
+   "Use the first rule that fits.\n- clothes: always REFUSE.\n- No receipt: MANAGER.\n- Paid in cash: REFUSE.\n- Bought online: CREDIT.\n- Brought back too late: EXCHANGE. Day limits: shoes 20, electronics 45, books 10, toys 10, clothes 10, kitchen things 10.\n- Otherwise: shoes REPAIR, electronics CREDIT, books EXCHANGE, toys REFUND, clothes REPAIR, kitchen things REPAIR.",
+   "Use the first rule that fits.\n- clothes: always REFUSE.\n- No receipt: MANAGER.\n- Paid in cash: REFUSE.\n- Bought online: MANAGER.\n- Brought back too late: EXCHANGE. Day limits: shoes 20, electronics 45, books 10, toys 10, clothes 10, kitchen things 10.\n- Otherwise: shoes REPAIR, electronics EXCHANGE, books EXCHANGE, toys EXCHANGE, clothes REPAIR, kitchen things EXCHANGE."
+  ]
+ },
+ {
+  "days": [
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for kitchen things.",
+     "customer": "I would like to return a frying pan that I purchased 47 days ago. Could you please assist me with this?"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They paid cash.",
+     "customer": "I'd like to return these trainers. I ordered them on your website 21 days ago and paid in cash."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just toys.",
+     "customer": "Good morning, I'd like to return a toy train that I bought from your store 12 days ago."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with shoes.",
+     "customer": "hey so i want to return these boots, i got them 3 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "hey i need to return this jacket i got 23 days ago, can i do that here"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "I'd like to return these jeans, which I purchased 27 days ago, but unfortunately I don't have the receipt with me."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "Hi there, I'd like to return these headphones I got 6 days ago, though I don't have a receipt with me. Ugh, sorry, my morning has been chaos since my cat knocked over my coffee."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "Honestly I've been meaning to come back about this scarf, the grey one, and it's been, what, 49 days now since I got it, which feels like forever, anyway I just wanted to bring it in."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with shoes.",
+     "customer": "I need to return these slippers, I got them 37 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with books.",
+     "customer": "Hi there! I need to return this atlas, and I got it 53 days ago. Sorry, it's been a crazy morning, my dog got into my coffee and I've been cleaning up ever since."
+    }
+   ],
+   [
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with shoes.",
+     "customer": "I need to return these boots I got 3 days ago, and honestly I'm already annoyed I have to deal with this at all."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That was a website order.",
+     "customer": "I want to return this comic. I got it 32 days ago and ordered it on your website."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for electronics.",
+     "customer": "I need to return these headphones, and I got them 57 days ago."
+    },
+    {
+     "right": "REFUND",
+     "reason": "Nothing special there, just electronics.",
+     "customer": "hey, i need to return this desk lamp i got 8 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just kitchen things.",
+     "customer": "i want to return this kettle, i got it 12 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "I got this blender 50 days ago and I need to return it, and honestly I'm already annoyed I have to deal with this at all."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Cash sales work differently.",
+     "customer": "I need to return these headphones I bought 37 days ago, and I paid in cash."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "There's no receipt.",
+     "customer": "hey, i want to return these headphones i got 58 days ago but i dont have the receipt"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "Ugh, I need to return this desk lamp. I got it 39 days ago and I don't have a receipt, so I'm hoping you can still help me out here."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with shoes.",
+     "customer": "Hi there! I need to return these sandals I bought, and I got them 40 days ago. Sorry, it's been a crazy morning, my dog somehow got into the bakery bag on the counter."
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for shoes.",
+     "customer": "Honestly I've been going back and forth on these trainers for ages, and it's been 40 days now since I got them, which I know is a bit over, but the thing is they just aren't really working for me and I wanted to bring them in before it got any later."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for books.",
+     "customer": "I need to return this comic, and I got it 36 days ago."
+    },
+    {
+     "right": "REFUND",
+     "reason": "Nothing special there, just electronics.",
+     "customer": "I'd like to return these headphones, please. I received them 13 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just kitchen things.",
+     "customer": "I'd like to return a kettle I purchased 14 days ago, please. Could you help me with that?"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with books.",
+     "customer": "So anyway, I know it's a bit odd, but I'm here to send back this cookbook, the one with the blue cover, and I'm sure I got it, let me think, 19 days ago, maybe a little more, my memory is terrible with dates these days."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for books.",
+     "customer": "I've been meaning to bring this in for a while, the atlas, you know, the big one with the maps of the old empires, and I only got it, what was it, 45 days ago, maybe a bit more, the days just blur together lately."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Cash sales work differently.",
+     "customer": "Good afternoon, I'd like to return a speaker that I purchased 55 days ago and paid for in cash. Thank you for your help."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just kitchen things.",
+     "customer": "I'd like to return this teapot, please. I received it 27 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with toys.",
+     "customer": "Hi there! I need to return this teddy bear I got 11 days ago, and oh my gosh, I almost missed my bus this morning because my cat knocked over my coffee."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "Hi there, I'd like to return this jumper, I got it 57 days ago. Sorry, I've been running around all morning and my coffee went cold twice!"
+    }
+   ],
+   [
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with electronics.",
+     "customer": "Hi there! I need to return this desk lamp I picked up 3 days ago, and sorry, I'm a bit frazzled because my dog somehow got into the car keys this morning and it's been a whole thing."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Cash sales work differently.",
+     "customer": "Ugh, I need to return this board game I bought 24 days ago, and yes, I paid cash, and no, I don't have a receipt, so what now?"
+    },
+    {
+     "right": "REFUND",
+     "reason": "Nothing special there, just toys.",
+     "customer": "I'd like to return this teddy bear, please. I purchased it 19 days ago and wanted to see what options are available to me."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "I bought this jumper online from your website 59 days ago and I need to return it."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They paid cash.",
+     "customer": "hey so i wanna return this teapot, i got it 26 days ago and i paid cash but i dont have the receipt"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with shoes.",
+     "customer": "hey so i need to return these sandals, i got them 44 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "hey so i need to return this teapot, i got it 54 days ago"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That was a website order.",
+     "customer": "Hi there! I'm hoping to return this desk lamp I ordered on your website 53 days ago, and it's been such a hectic morning that I almost forgot my coffee on the roof of my car."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "I bought these jeans 57 days ago and paid cash, and now I want to return them, but I don't have any receipt. This is ridiculous, I shouldn't have to dig through my life to prove I bought something here."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They paid cash.",
+     "customer": "Ugh, I need to return this phone charger. I bought it 46 days ago and paid in cash, so I hope that's still okay."
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "I want to return this cookbook I bought 14 days ago, and I don't have the receipt, but surely you can look it up."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just kitchen things.",
+     "customer": "I need to return this frying pan. I got it 4 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "Ugh, I need to return this phone charger, and I got it 20 days ago, but I don't have a receipt, so what am I supposed to do?"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just electronics.",
+     "customer": "Hi there! I need to return this phone charger I bought 19 days ago. Sorry, it's been a crazy morning, my cat knocked over my coffee twice before I even left the house!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "There's no receipt.",
+     "customer": "Oh, hi, sorry, I've got this board game, the one with the little plastic pieces, and I got it, let me think, 20 days ago, maybe a bit more, and no, I don't have the receipt, I looked everywhere, my bag, the car, but it's just not there, so I'm hoping you can still help me with the game I'm holding."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Online orders are handled another way.",
+     "customer": "hey, i need to return an atlas i got 3 days ago. i ordered it on your website"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That was a website order.",
+     "customer": "Ugh, I ordered this toy train from your website 8 days ago and I need to return it. Can you help me with that?"
+    },
+    {
+     "right": "REFUND",
+     "reason": "That's what we do with books.",
+     "customer": "hey, i need to return this cookbook i got 5 days ago"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with electronics.",
+     "customer": "hey, i need to return this phone charger i got 11 days ago, can i do that here"
+    },
+    {
+     "right": "REFUND",
+     "reason": "That's what we do with toys.",
+     "customer": "I got this board game 14 days ago and I need to return it, and honestly I'm pretty annoyed I have to deal with this at all."
+    }
+   ],
+   [
+    {
+     "right": "REFUND",
+     "reason": "That's what we do with toys.",
+     "customer": "Good afternoon, I'd like to return a toy train I purchased from your shop 19 days ago. Could you please help me with the process?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on clothes, ever.",
+     "customer": "hey i need to return a scarf i got 57 days ago, can i do that here"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Cash sales work differently.",
+     "customer": "Oh hi, so, I'm here about this desk lamp, which I should say I've had for a while now, like 44 days I think, and honestly I meant to come back sooner, but yeah, I paid for it in cash back then, if that matters for anything."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with kitchen things.",
+     "customer": "I need to return this blender. I got it 9 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for electronics.",
+     "customer": "Honestly the speaker's been sitting in my hallway for ages, and I only got around to bringing it back, but yeah, I picked it up 55 days ago and I'm just now standing here with it, so, well, here I am."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "Honestly I'm not even sure I can do this without a receipt, but I got this book, the novel with the blue cover, about 23 days back, and it just isn't really what I was hoping for, so I was wondering, well, what you can do here."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just electronics.",
+     "customer": "Ugh, I need to return this phone charger. I got it 30 days ago, and I can't believe I'm even having to deal with this."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Cash sales work differently.",
+     "customer": "Honestly I just need to get rid of these boots, they're the ones I bought, uh, back about 60 days ago now I think, and yeah I paid in cash, it was a whole thing at the register, anyway they just don't fit the way I hoped."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Cash sales work differently.",
+     "customer": "Hi there, I'd like to return this puzzle I bought, and I got it 8 days ago, so I hope that's still okay. I paid cash for it, by the way, and I've been stuck in traffic all morning, so I'm a little frazzled."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with electronics.",
+     "customer": "Ugh, I need to return this phone charger. I got it 60 days ago and it's just not working for me anymore."
+    }
+   ]
+  ],
+  "rules": [
+   "Use the first rule that fits.\n- clothes: always REFUSE.\n- Paid in cash: CREDIT.\n- No receipt: EXCHANGE.\n- Bought online: CREDIT.\n- Brought back too late: EXCHANGE. Day limits: shoes 10, electronics 30, books 10, toys 45, clothes 30, kitchen things 45.\n- Otherwise: shoes REPAIR, electronics REFUND, books CREDIT, toys EXCHANGE, clothes REPAIR, kitchen things EXCHANGE.",
+   "Use the first rule that fits.\n- clothes: always REFUSE.\n- Paid in cash: REPAIR.\n- No receipt: EXCHANGE.\n- Bought online: CREDIT.\n- Brought back too late: EXCHANGE. Day limits: shoes 10, electronics 30, books 10, toys 45, clothes 30, kitchen things 45.\n- Otherwise: shoes REPAIR, electronics CREDIT, books REFUND, toys REFUND, clothes REPAIR, kitchen things EXCHANGE."
+  ]
+ },
+ {
+  "days": [
+   [
+    {
+     "right": "MANAGER",
+     "reason": "There's no receipt.",
+     "customer": "Good afternoon, I'd like to return a board game I purchased 41 days ago, though I'm afraid I don't have the receipt with me."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "Hi there! I'm hoping to return these headphones, I picked them up 19 days ago. Sorry, it's been one of those mornings where I forgot my coffee in the car twice already!"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just books.",
+     "customer": "Hi there! I've got a cookbook I'd like to return, and I got it 17 days ago. Sorry, it's been one of those mornings where I've already spilled coffee on my sweater twice!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They paid cash.",
+     "customer": "I would like to return a blender, please. I purchased it 42 days ago and paid for it in cash."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "There's no receipt.",
+     "customer": "I bought these trainers 43 days ago and I need to return them, but I don't have the receipt, so I really don't know what you're going to say about that. This is ridiculous."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "Hi there! I'd like to return this teapot, I bought it 60 days ago. Sorry, I've had the worst morning, my cat knocked over my coffee before I even left the house!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with clothes.",
+     "customer": "Good morning, I'd like to return this jumper, which I bought 47 days ago. Would you be able to help me with that?"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "hey, i want to return these sandals i got 3 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "Ugh, I need to return this phone charger, and I got it 16 days ago, but I don't have a receipt with me, so I'm hoping you can still help."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with shoes.",
+     "customer": "Hi there! I'm hoping to return these boots I got 17 days ago. Sorry, it's been one of those mornings where I forgot my coffee at home and I'm running on fumes!"
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with clothes.",
+     "customer": "I bought these jeans 43 days ago and I need to return them, and honestly I'm irritated I have to deal with this at all."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Cash sales work differently.",
+     "customer": "hey, i need to return this toy train i got 37 days ago, i paid cash for it"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just books.",
+     "customer": "Honestly I just finished that novel, the one with the lighthouse, and I got it, what, 20 days ago now, maybe a little less, I keep losing track, anyway I'm here to return it."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for toys.",
+     "customer": "hey, i need to return this board game i got 47 days ago, is that still ok?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Good morning, I'd like to return a phone charger I bought 4 days ago, but I'm afraid I don't have the receipt with me."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with shoes.",
+     "customer": "Hi there! I'm hoping to return these sandals, I picked them up 25 days ago. Sorry, it's been one of those mornings where I've already spilled coffee on myself twice!"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Hi there, I'd like to return this phone charger I got 14 days ago. I ordered it on your website, and honestly I've been running around all morning, so forgive me if I'm a bit frazzled."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Cash sales work differently.",
+     "customer": "i want to return this puzzle, i got it 20 days ago and paid cash, i ordered it on your website"
+    },
+    {
+     "right": "MANAGER",
+     "reason": "They couldn't show a receipt.",
+     "customer": "I'd like to return these boots, which I got 18 days ago, though I'm afraid I don't have the receipt with me. I hope you can help me with this."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Ugh, I need to return this speaker. I got it 9 days ago and it just isn't working for me."
+    }
+   ],
+   [
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Hi there, I'd like to return this desk lamp, I got it 30 days ago. Sorry, it's been one of those mornings, my coffee spilled all over the car seat on the way here!"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just toys.",
+     "customer": "hey, i'd like to return this toy train i got 7 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "hey, i need to return these slippers, i got them 9 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Cash sales work differently.",
+     "customer": "Ugh, I need to return these sandals I bought 43 days ago, and I paid cash, but I don't have a receipt, so what am I supposed to do?"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with books.",
+     "customer": "Hi there, I'd like to return this comic I picked up 31 days ago. Also, my dog ate half my lunch this morning, so I'm running on coffee alone!"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Hi there, I'd like to return this phone charger I bought 11 days ago, though I paid in cash and I don't have the receipt, sorry about that. It's been such a hectic morning, my coffee went cold before I even got out the door!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "Hi there! I'm hoping to return these trainers I bought 42 days ago, and I've been stuck in traffic all morning, so pardon my frazzled state."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Hi there, I'd like to return this speaker I bought 40 days ago. Sorry, I've been running around all morning and my coffee's gone cold!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That was a website order.",
+     "customer": "I'd like to return a kettle I ordered from your website 4 days ago, please."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Online orders are handled another way.",
+     "customer": "I'd like to return a pair of boots I ordered from your website 3 days ago, please."
+    }
+   ],
+   [
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "I got this speaker 21 days ago and it's already giving me nothing but trouble, so I need to return it today."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "Good afternoon, I'd like to return a phone charger I bought 26 days ago, though I'm afraid I don't have the receipt with me."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with shoes.",
+     "customer": "I need to return these boots. I got them 14 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Online orders are handled another way.",
+     "customer": "hey i want to return a jumper i got 56 days ago and i ordered it on your website"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with books.",
+     "customer": "i want to return this comic i got 21 days ago, can i do that?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "I need to return this phone charger. I ordered it on your website 20 days ago."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "i want to return these headphones, i got them 20 days ago but i dont have the receipt, any way you can help"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for books.",
+     "customer": "I got this atlas 57 days ago and I need to return it, and honestly I'm annoyed I'm even standing here about it."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That was a website order.",
+     "customer": "I'd like to return this jumper. I got it 29 days ago and ordered it on your website."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Ugh, I need to return this desk lamp. I got it 20 days ago and it's just not working for me anymore."
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "Hi there, I need to return this blender I bought 23 days ago, and sorry, I'm a bit frazzled because I spilled coffee all over my car on the way in."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just books.",
+     "customer": "Honestly it's kind of a long story, but anyway I need to send back this comic, the one with the blue cover, and I'm pretty sure I got it about 10 days ago, maybe a little less, I lost track of the days this week."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "I need to return these slippers, I got them 16 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That was a website order.",
+     "customer": "I'd like to return a novel I ordered from your website 12 days ago, please."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Online orders are handled another way.",
+     "customer": "Honestly I've been meaning to come back about this teapot, it's the one I ordered off your website, and I know it's been a few weeks, something like 21 days now, so I hope that's still okay to bring it in, because the whole thing just isn't working out for me."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "There's no receipt.",
+     "customer": "I want to return these jeans. I got them 60 days ago, and I don't have the receipt."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "I ordered this speaker on your website 16 days ago and paid cash for it, and now I need to return it. Honestly, I'm really annoyed I have to deal with this at all."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "I bought these headphones 57 days ago and I need to return them, but I don't have the receipt, so I'm not sure what you can do here. This is ridiculous."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for shoes.",
+     "customer": "I bought these sandals 51 days ago and I need to return them, and honestly I'm really annoyed I have to deal with this at all."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for clothes.",
+     "customer": "I need to return this jacket, and I got it 49 days ago, so I'm really annoyed I'm even having to deal with this."
+    }
+   ],
+   [
+    {
+     "right": "REPAIR",
+     "reason": "They couldn't show a receipt.",
+     "customer": "I bought this comic 18 days ago and I want to return it, but I don't have the receipt, so I'm not sure what you can do here. This is ridiculous, I shouldn't have to jump through hoops for a comic I didn't even like."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Hi there! I'd like to return this desk lamp, I got it 12 days ago and paid in cash. Ugh, my morning has been a total whirlwind, I almost forgot my umbrella at home!"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Hi there, I'd like to return these headphones I picked up 54 days ago. Also, sorry for the wait, my dog decided to bark at every squirrel on the way over!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just books.",
+     "customer": "I've had this atlas for about 30 days now, and honestly I just can't see myself using it, so I was hoping to get it sorted out, because the maps are lovely but it's just sitting there, and oh, it was 30 days, I think, maybe a bit more, I'm not totally sure."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They paid cash.",
+     "customer": "Hi there! I'd like to return these jeans, I got them 11 days ago and paid in cash. Ugh, my morning coffee spilled all over my bus seat on the way here, so I'm glad to finally get this sorted."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with shoes.",
+     "customer": "Good afternoon, I'd like to return these sandals, which I received 38 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with books.",
+     "customer": "I need to return this novel. I got it 41 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They paid cash.",
+     "customer": "I got this comic five days ago and I'm done with it, so I want to return it, and yes, I paid cash, so deal with it already."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "Honestly I've been meaning to get back here, it's been, let me think, 27 days since I picked up this phone charger, and I know that's kind of a while, but it just never seemed to work right so I'm here to return it."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Hi there! I need to return this phone charger I bought 28 days ago. Sorry, it's been one of those mornings where I've forgotten my coffee twice already!"
+    }
+   ]
+  ],
+  "rules": [
+   "Use the first rule that fits.\n- electronics: always REFUSE.\n- Paid in cash: EXCHANGE.\n- Bought online: EXCHANGE.\n- No receipt: MANAGER.\n- Brought back too late: EXCHANGE. Day limits: shoes 45, electronics 45, books 45, toys 20, clothes 30, kitchen things 20.\n- Otherwise: shoes EXCHANGE, electronics CREDIT, books CREDIT, toys REPAIR, clothes REFUND, kitchen things REPAIR.",
+   "Use the first rule that fits.\n- electronics: always REFUSE.\n- Paid in cash: EXCHANGE.\n- Bought online: EXCHANGE.\n- No receipt: REPAIR.\n- Brought back too late: EXCHANGE. Day limits: shoes 45, electronics 45, books 45, toys 20, clothes 30, kitchen things 20.\n- Otherwise: shoes CREDIT, electronics CREDIT, books EXCHANGE, toys REPAIR, clothes REFUND, kitchen things EXCHANGE."
+  ]
+ },
+ {
+  "days": [
+   [
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for books.",
+     "customer": "I'm trying to return this novel, and I got it 54 days ago, so I really don't understand why you're giving me a hard time about it."
+    },
+    {
+     "right": "REFUND",
+     "reason": "That's what we do with electronics.",
+     "customer": "I'd like to return these headphones, please. I received them 21 days ago."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "It arrived broken, that's different.",
+     "customer": "I want to return this puzzle. I got it 18 days ago, and it was already broken when I opened it, so I'm really annoyed I have to deal with this at all."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for toys.",
+     "customer": "hey, i need to return this teddy bear, i got it 52 days ago"
+    },
+    {
+     "right": "MANAGER",
+     "reason": "It arrived broken, that's different.",
+     "customer": "Ugh, I need to return this desk lamp. I got it 9 days ago and it was already broken when I opened the box."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for toys.",
+     "customer": "I need to return this toy train. I got it 53 days ago."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back kitchen things.",
+     "customer": "I need to return this kettle. I got it 27 days ago."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "It arrived broken, that's different.",
+     "customer": "This desk lamp I bought is broken, and I got it 26 days ago, so I'm bringing it back. It was already broken when I opened the box, so this isn't something I did."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "It's been opened.",
+     "customer": "i want to return this atlas, i got it 60 days ago and i already opened the packaging and used it a bit"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for clothes.",
+     "customer": "I need to return this scarf, and I got it 51 days ago, so I'm not thrilled about having to deal with this at all."
+    }
+   ],
+   [
+    {
+     "right": "REFUSE",
+     "reason": "We never take back kitchen things.",
+     "customer": "Hi there, I'd like to return this kettle, I picked it up 12 days ago. Sorry, it's been one of those mornings, my bus was late and I nearly dropped my coffee on the way in!"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "hey, i need to return these sandals i got 10 days ago, can i do that here?"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with books.",
+     "customer": "Hi there! I'm hoping to return this comic I picked up 8 days ago, and sorry, it's been one of those mornings where I've forgotten my own name twice already, but here we go."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with shoes.",
+     "customer": "Honestly the slippers are just not what I expected, and I know it's been a while, I think it was 32 days ago, maybe a bit more, anyway I'd like to send these slippers back, if that's still possible."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "That was a website order.",
+     "customer": "Hi there! I'm hoping to return a board game I picked up from your website 58 days ago, but first I have to tell you about my morning, which involved a very confused cat knocking over my coffee."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with shoes.",
+     "customer": "I'd like to return these slippers, please. I received them 29 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with clothes.",
+     "customer": "I'm here to return this scarf, and I got it 33 days ago, so I really hope you can take it back."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for books.",
+     "customer": "I'd like to return this novel, please. I purchased it 57 days ago and wanted to see whether it's something I can bring back today."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on kitchen things, ever.",
+     "customer": "I need to return this blender, and I got it 58 days ago, so I really don't want to hear any nonsense about the window being up."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for shoes.",
+     "customer": "hey, i want to return these slippers i got 52 days ago, can i do that?"
+    }
+   ],
+   [
+    {
+     "right": "REFUSE",
+     "reason": "We never take back kitchen things.",
+     "customer": "I need to return this kettle. I got it 14 days ago."
+    },
+    {
+     "right": "REFUND",
+     "reason": "That's what we do with clothes.",
+     "customer": "Good afternoon, I'd like to return a scarf I purchased from you. I got it 3 days ago, so I hope it's still possible to take it back."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just toys.",
+     "customer": "hey i need to return a teddy bear i got it 10 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "That was a website order.",
+     "customer": "hey, i need to return a toy train i ordered on your website 29 days ago"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with books.",
+     "customer": "I'd like to return an atlas, please. I received it 14 days ago."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "Honestly the box was already a mess when I opened it, and the thing inside was broken, but anyway, I got this puzzle 43 days ago and I just need to return it, because I didn't even get a chance to try it out before I saw the pieces were cracked."
+    },
+    {
+     "right": "REFUND",
+     "reason": "Nothing special there, just clothes.",
+     "customer": "hey i need to return this jacket, i got it 21 days ago"
+    },
+    {
+     "right": "REFUND",
+     "reason": "Nothing special there, just clothes.",
+     "customer": "I need to return this jacket, and I got it 16 days ago."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "That was a website order.",
+     "customer": "hey i wanna return these jeans i bought off your website, got them 33 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "That was a website order.",
+     "customer": "Hi there, I'd like to return this jumper, which I ordered on your website 19 days ago. Sorry, I've been running around all morning and my coffee went cold before I even got here!"
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "Online orders are handled another way.",
+     "customer": "I ordered this comic from your website 34 days ago and I want to return it, so I need to know how this works. I'm not happy about having to deal with this at all."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with shoes.",
+     "customer": "I want to return these trainers, and I got them 35 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "It's been opened.",
+     "customer": "I'd like to return this novel, please. I purchased it 14 days ago, and although I opened the packaging, I did read a portion of it."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just books.",
+     "customer": "Oh, hi, sorry, I was hoping to get rid of this cookbook I picked up, and it's been, what, 22 days now I think, maybe a bit more, anyway it's the one with the blue cover and I just don't cook from it really."
+    },
+    {
+     "right": "REFUND",
+     "reason": "Nothing special there, just electronics.",
+     "customer": "I need to return this speaker. I got it 43 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "It's been opened.",
+     "customer": "I want to return this speaker. I got it 58 days ago, and I opened the packaging and used it."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for clothes.",
+     "customer": "hey i need to return this scarf i got 32 days ago, is that still ok?"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Online orders are handled another way.",
+     "customer": "Ugh, I ordered this jacket on your website 50 days ago and I really need to return it. I can't believe I'm having to stand here dealing with this."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on kitchen things, ever.",
+     "customer": "hey so i need to return this blender i got 14 days ago"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just toys.",
+     "customer": "I need to return this toy train, and I got it 6 days ago."
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "That was a website order.",
+     "customer": "So I got this cookbook, um, I think it was three days ago now, and I'd ordered it off your website, which was easy enough, but I've already opened the packaging and actually cooked a couple of things out of it, so I'm not sure if that even matters here, I'm just bringing it back because, well, I'm here."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They'd already used it.",
+     "customer": "This cookbook I bought 18 days ago is the one I want to return, and yes, I opened it and used it, but I still think I should be able to send it back."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back kitchen things.",
+     "customer": "hey, i need to return this frying pan i got 55 days ago, can i do that here?"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "Hi there! I'm hoping to return this cookbook I picked up 31 days ago, and I'm sorry, it's been one of those mornings where I've already spilled coffee on my sleeve."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back kitchen things.",
+     "customer": "I need to return this frying pan. I got it 52 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They'd already used it.",
+     "customer": "Honestly it's a bit of a mess, the thing I want to send back is the teddy bear, and I've had it, well, I got it 60 days ago now, and yeah I did open the packaging and played with it a bit, so I know that's not ideal, but anyway I'm here about the bear."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with clothes.",
+     "customer": "I need to return this jumper, I got it 27 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for shoes.",
+     "customer": "i need to return these trainers, i got them 57 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on kitchen things, ever.",
+     "customer": "i want to return a kettle i ordered on your website 38 days ago"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for toys.",
+     "customer": "Hi there! I'd like to return this teddy bear, I got it 33 days ago. Sorry, it's been one of those mornings, my neighbor's dog ate my car keys and I've been on hold with the locksmith forever."
+    }
+   ],
+   [
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with clothes.",
+     "customer": "Good afternoon, I'd like to return a scarf I purchased 34 days ago. Would you be able to assist me with that?"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They'd already used it.",
+     "customer": "I want to return this cookbook. I got it 13 days ago, and I opened the packaging and used it."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Online orders are handled another way.",
+     "customer": "I'd like to return a puzzle I ordered from your website 5 days ago, please."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on kitchen things, ever.",
+     "customer": "Hi there! I'm hoping to return this blender I got 58 days ago, and honestly my morning has been a whirlwind, I almost forgot my coffee in the car."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "It's been opened.",
+     "customer": "I bought this cookbook 17 days ago, and I've already opened the packaging and used it, but I still want to return it. Honestly, this is ridiculous, and I expected better from you people."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Online orders are handled another way.",
+     "customer": "hi, i need to return an atlas i ordered on your website 40 days ago. it was already broken when it arrived."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with toys.",
+     "customer": "Ugh, sorry, so I bought this board game, I think it was about 24 days ago, maybe a little more, and honestly I just want to bring it back because my kid already has one like it and I don't really know why I got it in the first place."
+    },
+    {
+     "right": "REFUND",
+     "reason": "That's what we do with electronics.",
+     "customer": "Ugh, I need to return this phone charger. I got it 35 days ago and it's just not working for me anymore."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on kitchen things, ever.",
+     "customer": "I want to return this kettle. I got it 22 days ago, it was already broken when I opened the packaging and used it."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "Hi there, I'd like to return this puzzle, I got it 12 days ago and it was already broken when I opened it, which is a bit frustrating since I had planned to spend my whole afternoon on it. Sorry, it's been one of those mornings where the coffee machine at work also broke."
+    }
+   ]
+  ],
+  "rules": [
+   "Use the first rule that fits.\n- kitchen things: always REFUSE.\n- Bought online: REFUSE.\n- Arrived broken: MANAGER.\n- Opened and used: CREDIT.\n- Brought back too late: CREDIT. Day limits: shoes 20, electronics 45, books 30, toys 10, clothes 30, kitchen things 30.\n- Otherwise: shoes CREDIT, electronics REFUND, books REPAIR, toys REPAIR, clothes REFUND, kitchen things CREDIT.",
+   "Use the first rule that fits.\n- kitchen things: always REFUSE.\n- Bought online: EXCHANGE.\n- Arrived broken: MANAGER.\n- Opened and used: CREDIT.\n- Brought back too late: CREDIT. Day limits: shoes 20, electronics 45, books 30, toys 10, clothes 30, kitchen things 30.\n- Otherwise: shoes REFUND, electronics REFUND, books EXCHANGE, toys REPAIR, clothes REPAIR, kitchen things CREDIT."
+  ]
+ },
+ {
+  "days": [
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with clothes.",
+     "customer": "I'm here to return these jeans I bought 24 days ago, and I expect this to be quick because I've already waited long enough."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back shoes.",
+     "customer": "Ugh, sorry, so I've got these sandals, and I know it's been a while, like 56 days I think, maybe a bit more, the days kind of blur together, but yeah, I'd like to send the sandals back."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with books.",
+     "customer": "I need to return this comic, and I got it 25 days ago."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on shoes, ever.",
+     "customer": "Ugh, sorry, hi, so these sandals, I've had them, um, 17 days now, and they just aren't what I thought they'd be, you know how it is, so I was hoping to bring them back."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with electronics.",
+     "customer": "Hi there! I need to return this desk lamp I bought 30 days ago, and honestly I've had the worst morning, my coffee spilled all over my keyboard."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for kitchen things.",
+     "customer": "hey, i need to return this frying pan i got 37 days ago, can i do that?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "It's been opened.",
+     "customer": "Ugh, I need to return this desk lamp. I got it 40 days ago and I already opened the packaging and used it, but it just isn't working out for me."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for books.",
+     "customer": "Hi there! I'd like to return this novel I picked up 47 days ago, and sorry, I've been running around all morning and my coffee's already gone cold."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back shoes.",
+     "customer": "i wanna return these trainers, i got them 10 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for kitchen things.",
+     "customer": "Good afternoon, I'd like to return a frying pan that I purchased 55 days ago. Would you be able to assist me with that?"
+    }
+   ],
+   [
+    {
+     "right": "REPAIR",
+     "reason": "Cash sales work differently.",
+     "customer": "Hi there, I'd like to return this cookbook I bought 9 days ago. I paid for it in cash, and yes, I did open the packaging and use it a bit, sorry, my dog chewed my coffee mug this morning and I'm still annoyed about it."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "They'd already used it.",
+     "customer": "I'd like to return a kettle I bought 57 days ago. I opened the packaging and used it, but I'm hoping you can help me with it."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with books.",
+     "customer": "hey, i need to return this atlas i got 8 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just electronics.",
+     "customer": "Good afternoon, I'd like to return a speaker that I purchased from you. I received it 16 days ago, and I'd appreciate your help with the process."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with electronics.",
+     "customer": "Hi there, I'm here to return these headphones I picked up 54 days ago. Also, sorry for the wait, my dog decided to eat one of my gloves on the walk over!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with books.",
+     "customer": "Hi there! I'm hoping to return this cookbook I picked up 5 days ago. Sorry, it's been one of those mornings, I spilled my coffee on the bus!"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on shoes, ever.",
+     "customer": "Good afternoon, I'd like to return a pair of sandals I purchased 55 days ago. I hope you can help me with this."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with clothes.",
+     "customer": "hey i need to return this jacket, i got it 17 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for books.",
+     "customer": "I'd like to return this atlas, please. I received it 25 days ago."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "It's been opened.",
+     "customer": "I would like to return the kettle I purchased 9 days ago. I have opened the packaging and used it, but I would appreciate your assistance with the return."
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "Hi there! I'm hoping to return this frying pan I bought 32 days ago. Sorry, it's been a hectic morning, my dog somehow got into the car and ate a whole sandwich."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on shoes, ever.",
+     "customer": "Oh, hi, sorry, I've got these boots, they're the brown ones, the ones I bought at the start of the month, well, 29 days ago now, and I just really need to get rid of them, they're not right for me at all."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for kitchen things.",
+     "customer": "I need to return this blender, and I got it 49 days ago, so I really don't understand why there's a problem with that!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for clothes.",
+     "customer": "Good afternoon, I'd like to return this jumper, which I got 28 days ago. Would you be able to help me with that?"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for kitchen things.",
+     "customer": "I'd like to return this teapot, please. I received it 39 days ago."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back shoes.",
+     "customer": "i want to return these trainers, i got them 17 days ago but i dont have the receipt"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with clothes.",
+     "customer": "hey, i need to return this jacket i got 29 days ago, can you help me with that"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They paid cash.",
+     "customer": "I need to return this speaker. I bought it 54 days ago and paid cash, and I want to get this sorted out today."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for clothes.",
+     "customer": "Ugh, I need to return this scarf, and I got it 44 days ago, so I hope that's still okay."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on shoes, ever.",
+     "customer": "I've had these slippers for, um, 19 days now, and I just don't think they're right for me, so I was hoping to bring them back, honestly it's kind of a long story about my cousin's wedding and why I bought them in the first place."
+    }
+   ],
+   [
+    {
+     "right": "REFUND",
+     "reason": "They'd already used it.",
+     "customer": "I would like to return a cookbook I purchased 22 days ago. I opened the packaging and have used it, but I hope it can still be taken back."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "I bought this frying pan 59 days ago and I need to return it, but I don't have a receipt, and yes, I opened the packaging and used it. I really didn't expect to be grilled about this, so can we just get it sorted?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on shoes, ever.",
+     "customer": "I want to return these boots. I got them 35 days ago, paid cash, and I opened the box and wore them a bit."
+    },
+    {
+     "right": "REFUND",
+     "reason": "It's been opened.",
+     "customer": "I need to return this jacket. I got it 32 days ago, and I opened the packaging and wore it."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with toys.",
+     "customer": "Good afternoon, I'd like to return a puzzle I purchased from your shop. I got it 19 days ago, and I was hoping you could help me with the process."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "There's no receipt.",
+     "customer": "Ugh, sorry, so I've got this comic, the one with the blue cover, and I just don't want it anymore, and honestly I can't even find the paperwork for it, not that I ever really kept any, but it's been, what, 14 days since I picked it up, maybe 14 and a half, so anyway, can you help me with this?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on shoes, ever.",
+     "customer": "I need to return these sandals. I got them 37 days ago."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back shoes.",
+     "customer": "i want to return these trainers, i got them 17 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "I got this desk lamp 60 days ago and I need to return it, but I don't have a receipt, and yes, I opened the box and used it. Is that going to be a problem?"
+    },
+    {
+     "right": "REFUND",
+     "reason": "It's been opened.",
+     "customer": "Ugh, I want to return these headphones. I got them 52 days ago, and yes, I opened the packaging and used them, but they're not working right."
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for clothes.",
+     "customer": "I need to return this scarf. I got it 43 days ago."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They paid cash.",
+     "customer": "Hi there! I'd like to return this desk lamp, I got it 16 days ago and paid cash, which I know makes things a bit trickier. Sorry, it's been one of those mornings where I've already misplaced my keys twice!"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Cash sales work differently.",
+     "customer": "Hi there, I'd like to return this toy train I got 3 days ago. I paid cash for it, and I don't have a receipt, sorry, I've been running around all morning and my coffee has gone cold."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with clothes.",
+     "customer": "Oh, hi, sorry, I'm here about a jacket, I think I need to bring it back, though it's been, let me see, 58 days since I got it, which feels like forever but also not, anyway it's the jacket I wanted to return."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with toys.",
+     "customer": "Oh, and I should mention it's been about 40 days since I got the puzzle, which I know is a bit of a stretch, but I still wanted to bring this one back to you, the thousand-piece one with the lighthouse, because it just isn't for me."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They paid cash.",
+     "customer": "I need to return these headphones, and I got them 42 days ago. I paid cash, I'll admit I opened the packaging and used them, but they just don't work for me."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "Honestly it's a teddy bear I need to send back, the brown one, and I'm not sure if it's still allowed since it's been 42 days now, and oh, I don't have any slip or paper or anything from when I got it, just me standing here hoping you can look it up."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back shoes.",
+     "customer": "i want to return these trainers, i got them 52 days ago and i opened the box and wore them a bit"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with clothes.",
+     "customer": "Honestly it's a bit of a long story, but anyway I'm hoping to get this scarf sent back, and I know it's been a while since I picked it up, like 52 days now, and I just wasn't sure whether that still counts or whatever."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "I need to return this puzzle. I got it 5 days ago, and I don't have the receipt."
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for kitchen things.",
+     "customer": "I need to return this frying pan, and I got it 48 days ago, so I really don't understand why there's a problem with that. Can you just sort it out?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back shoes.",
+     "customer": "Ugh, sorry, I've been standing in this queue forever, but anyway, these trainers, I want to bring them back, and it's been like 55 days since I got them, which I think is still okay, right?"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "hey so i need to return this frying pan, i got it 57 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for clothes.",
+     "customer": "hey i need to return this jacket, i got it 38 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for clothes.",
+     "customer": "I bought this jumper 57 days ago and I need to return it, and honestly I'm annoyed I have to come back here at all."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with toys.",
+     "customer": "I need to return this board game I bought 7 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "hey so i need to return this desk lamp i got 23 days ago, i dont have a receipt but i hope thats ok"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's too late for clothes.",
+     "customer": "I bought these jeans 54 days ago and I need to return them, so what do I have to do?"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just clothes.",
+     "customer": "Good afternoon, I'd like to return a scarf that I received 3 days ago. Would you be able to help me with that?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back shoes.",
+     "customer": "I want to return these sandals. I got them 10 days ago, and I opened the packaging and wore them."
+    }
+   ]
+  ],
+  "rules": [
+   "Use the first rule that fits.\n- shoes: always REFUSE.\n- Paid in cash: REPAIR.\n- No receipt: EXCHANGE.\n- Opened and used: REFUSE.\n- Brought back too late: EXCHANGE. Day limits: shoes 30, electronics 30, books 10, toys 45, clothes 20, kitchen things 20.\n- Otherwise: shoes REPAIR, electronics EXCHANGE, books EXCHANGE, toys REFUND, clothes EXCHANGE, kitchen things EXCHANGE.",
+   "Use the first rule that fits.\n- shoes: always REFUSE.\n- Paid in cash: REPAIR.\n- No receipt: EXCHANGE.\n- Opened and used: REFUND.\n- Brought back too late: EXCHANGE. Day limits: shoes 30, electronics 30, books 10, toys 45, clothes 20, kitchen things 20.\n- Otherwise: shoes REPAIR, electronics REFUND, books EXCHANGE, toys EXCHANGE, clothes EXCHANGE, kitchen things CREDIT."
+  ]
+ },
+ {
+  "days": [
+   [
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just toys.",
+     "customer": "I need to return this toy train, and I got it 16 days ago."
+    },
+    {
+     "right": "REFUND",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "hey i need to return these sandals i got them 11 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Ugh, sorry, so these headphones, I've had them, what, 17 days now I think, and I just don't really need them anymore, and oh, I paid for them in cash, which I guess I should have mentioned first, anyway they're just sitting in my bag and I wanted to get this sorted out today."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just books.",
+     "customer": "Ugh, I'm trying to return this atlas, and I only got it 3 days ago, so I really need this sorted out today."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "Hi there! I'm hoping to return this desk lamp I bought 52 days ago, and I paid cash for it. Also, my dog decided my morning shoe rack was a chew toy, so I'm running on very little sleep today!"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with toys.",
+     "customer": "Honestly I just need to get rid of this board game, it's the one with the little wooden pieces, and I think I got it, uh, 33 days ago now, or maybe it was a bit more, anyway it's the game I'm returning."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They'd already used it.",
+     "customer": "I want to return this puzzle. I got it 33 days ago, and I opened the packaging and used it."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Cash sales work differently.",
+     "customer": "hey, i need to return this frying pan i got 15 days ago, i paid cash for it"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "I need to return a phone charger I got 39 days ago, and I don't have the receipt."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just toys.",
+     "customer": "I bought this teddy bear 18 days ago and I need to return it, so can you help me with that? I can't believe I have to go through this hassle over a bear!"
+    }
+   ],
+   [
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "I'd like to return a comic I purchased from your store, and I bought it 39 days ago."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just toys.",
+     "customer": "Hi there! I'm hoping to return this teddy bear I picked up 3 days ago. Also, my dog ate half my lunch this morning, so it's been quite the day already!"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for books.",
+     "customer": "Ugh, sorry, I've been meaning to get here for ages, it's been like 55 days since I picked up that comic, the one with the blue cover, which I'm not even sure I want to return anymore, but I'm here, so."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "Good afternoon, I'd like to return a blender that I purchased 22 days ago, though I'm afraid I don't have the receipt with me. Would you be able to help me with this?"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with toys.",
+     "customer": "i want to return this board game i got 23 days ago"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "hey so i need to return this cookbook, i got it 47 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They paid cash.",
+     "customer": "I'd like to return this scarf, please. I bought it 44 days ago and paid for it in cash."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for clothes.",
+     "customer": "Okay so I'm kind of hoping you can help with these jeans, I got them, uh, wait, it's been about 47 days now I think, which I know is a bit past what I'd normally do, but anyway I really just need to send them back."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They paid cash.",
+     "customer": "Ugh, I need to return this jacket. I bought it 13 days ago and paid cash, so I hope this isn't a hassle."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just books.",
+     "customer": "I bought this comic from you 2 days ago and I want to return it, and I'm honestly annoyed I even have to deal with this."
+    }
+   ],
+   [
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "I need to return this blender, and I got it 35 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with clothes.",
+     "customer": "I've been meaning to bring this scarf back, which I should have done ages ago, honestly, it's been sitting in my drawer since, let me think, 56 days now, maybe a bit more, but yes, it's the scarf I need to return."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "I need to return these headphones. I got them 12 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Cash sales work differently.",
+     "customer": "I'd like to return this jumper, please. I bought it five days ago and paid in cash, but I'm afraid I don't have the receipt with me."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with books.",
+     "customer": "hey, i need to return this atlas i got 18 days ago, can i do that here?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "I need to return this desk lamp. I got it 22 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just kitchen things.",
+     "customer": "Oh, hi, sorry, I'm here about the teapot, the one I bought, well, it's been about 18 days now since I got it, which feels like no time at all and also forever, anyway I need to bring it back."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "I'd like to return a comic I purchased from your shop 43 days ago, if that's possible."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for toys.",
+     "customer": "Ugh, I need to return this toy train, and I got it 59 days ago, so I really hope you can help me with this."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with toys.",
+     "customer": "Hi there, I'd like to return this puzzle I picked up 8 days ago. Sorry, it's been one of those mornings, I almost forgot my umbrella and it's pouring out there!"
+    }
+   ],
+   [
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "I'd like to return this desk lamp, please. I purchased it 47 days ago and would appreciate your help with the process."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Honestly the lamp, the desk lamp, I'm bringing it back, and it's been about, let me think, 7 days since I got it, which is kind of a blur because of the week I've had."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They paid cash.",
+     "customer": "hey so i want to return this cookbook i got 7 days ago, paid cash for it, dont have a receipt, and yeah i opened it and used it a bit"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just kitchen things.",
+     "customer": "I got this kettle 18 days ago and I need to return it, and honestly I'm already annoyed I have to deal with this at all."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "hey i need to return this phone charger, i got it 31 days ago"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "Hi there! I'd like to return these boots I got 34 days ago. Sorry, it's been one of those mornings where I've already spilled coffee on myself twice!"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "There's no receipt.",
+     "customer": "I'd like to return this atlas, which I received 2 days ago. I don't have a receipt, I'm afraid, and I did open the packaging and use it before deciding to return it."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with clothes.",
+     "customer": "hey i need to return this scarf i got it 50 days ago, is that still ok"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "Hi there! I'd like to return this novel I picked up 23 days ago, and honestly, I've been carrying it around all morning while my coffee went cold on the bus."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They paid cash.",
+     "customer": "I want to return this teddy bear. I got it 56 days ago, paid cash, and I don't have a receipt. I opened the packaging and used it already."
+    }
+   ],
+   [
+    {
+     "right": "REFUSE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "Ugh, I really need to return this scarf. I got it 39 days ago, and I don't have a receipt, so I'm not sure what you can do."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with shoes.",
+     "customer": "I need to return these slippers, and I got them 18 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just clothes.",
+     "customer": "Ugh, I need to return this scarf. I got it just 2 days ago and I'm not happy with it at all."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with toys.",
+     "customer": "Hi there! I need to return this board game, I got it 32 days ago. Sorry, I've been running around all morning and my coffee's already gone cold."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They'd already used it.",
+     "customer": "I want to return this board game. I bought it 44 days ago, and I opened the packaging and played with it."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just toys.",
+     "customer": "I got this puzzle 12 days ago and I need to return it."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just clothes.",
+     "customer": "Hi there! I'd like to return this scarf I picked up 8 days ago. Sorry, it's been one of those mornings where I've already spilled coffee on myself twice."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "I need to return this novel, and I got it 22 days ago, so I really hope you can help me with this today!"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for toys.",
+     "customer": "Hi there, I'd like to return this toy train I bought, but I got it 54 days ago, so I hope that's still okay. I've been running errands all morning and my coffee has gone cold, so I'm a bit frazzled!"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They paid cash.",
+     "customer": "I'd like to return this jacket, please. I bought it 34 days ago and paid for it in cash."
+    }
+   ],
+   [
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with clothes.",
+     "customer": "Good afternoon, I'd like to return a jacket that I purchased from your store. I received it 19 days ago, and I was hoping you could help me with the return process."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for kitchen things.",
+     "customer": "This kettle is going back, I got it 49 days ago and I'm not happy about having to deal with this at all."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "There's no receipt.",
+     "customer": "I bought these boots 20 days ago and I need to return them, but I don't have a receipt, and yeah, I opened the box and wore them, so I know that's a problem. Can you just look them up for me?"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with shoes.",
+     "customer": "I'd like to return these slippers, please. I received them 12 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "I need to return this novel. I got it 48 days ago."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "There's no receipt.",
+     "customer": "Hi there, I'd like to return these sandals I picked up 5 days ago, though I don't have a receipt with me. Sorry, I'm a bit frazzled today since my bus was late and I nearly dropped my coffee on the way in!"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "hey i'm trying to return these slippers, i got them 39 days ago"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just clothes.",
+     "customer": "hey i wanna return this jumper, i got it 18 days ago"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They paid cash.",
+     "customer": "I need to return this kettle. I bought it 46 days ago and paid cash."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "They couldn't show a receipt.",
+     "customer": "Good afternoon, I'd like to return a cookbook I purchased 43 days ago, though I'm afraid I don't have the receipt with me."
+    }
+   ]
+  ],
+  "rules": [
+   "Use the first rule that fits.\n- electronics: always REFUSE.\n- Paid in cash: EXCHANGE.\n- No receipt: REFUSE.\n- Opened and used: EXCHANGE.\n- Brought back too late: CREDIT. Day limits: shoes 45, electronics 30, books 20, toys 30, clothes 20, kitchen things 20.\n- Otherwise: shoes REFUND, electronics REPAIR, books EXCHANGE, toys REPAIR, clothes REFUND, kitchen things CREDIT.",
+   "Use the first rule that fits.\n- electronics: always REFUSE.\n- Paid in cash: REPAIR.\n- No receipt: REFUSE.\n- Opened and used: EXCHANGE.\n- Brought back too late: CREDIT. Day limits: shoes 45, electronics 30, books 20, toys 30, clothes 20, kitchen things 20.\n- Otherwise: shoes CREDIT, electronics REPAIR, books CREDIT, toys REPAIR, clothes EXCHANGE, kitchen things CREDIT."
+  ]
+ },
+ {
+  "days": [
+   [
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "hey, i need to return these boots, i got them 9 days ago"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with toys.",
+     "customer": "I'd like to return a puzzle I purchased, and I got it 18 days ago. Would it be possible to speak with someone about this, please?"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "Hi there! I'm hoping to return this novel I picked up 45 days ago, but first I have to say my morning has been a total whirlwind, with my cat knocking my coffee over before I even left the house."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with shoes.",
+     "customer": "hey so i want to return these slippers, i got them 40 days ago"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with shoes.",
+     "customer": "I need to return these slippers. I got them 37 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That was a website order.",
+     "customer": "I'd like to return this atlas. I bought it 33 days ago on your website and paid in cash."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "I ordered these jeans on your website 24 days ago and I need to return them, so I don't know why this is taking so long."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "I ordered these jeans on your website, paid in cash, and now I need to return them, but it's been 46 days since I got them! This is ridiculous, I can't believe I'm even having to deal with this."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just kitchen things.",
+     "customer": "I got this teapot five days ago and I need to return it, and honestly I'm really annoyed I have to deal with this at all."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with shoes.",
+     "customer": "Honestly these slippers are just not working for me, and I think I got them, what, 25 days ago now, maybe a little more, so I'm hoping you can help me sort out sending them back."
+    }
+   ],
+   [
+    {
+     "right": "REFUSE",
+     "reason": "Cash sales work differently.",
+     "customer": "Hi there, I'd like to return this speaker, I got it 36 days ago and paid cash for it. Sorry, it's been a crazy morning, my dog chewed through the leash on the way in!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just electronics.",
+     "customer": "Hi there! I need to return this speaker I picked up 2 days ago. Sorry, it's been a crazy morning, I nearly forgot my coffee in the car!"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "Cash sales work differently.",
+     "customer": "Hi there! I'd like to return these sandals I bought, and I'm still within the window since it's only been 29 days. Oh, and I paid cash for them, which I know can make these things trickier, but here we are. Sorry, my coffee's already gone cold on the walk over!"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "hey, i need to return this blender i got 51 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "Cash sales work differently.",
+     "customer": "I'd like to return this atlas, which I purchased 58 days ago and paid for in cash. Would you be able to help me with that?"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That was a website order.",
+     "customer": "I need to return these slippers. I got them 6 days ago, and I ordered them on your website."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "Cash sales work differently.",
+     "customer": "Ugh, so I've had this thing... oh, cash, I paid cash for it, and it's the toy train, the little one, and I got it, let me think, 19 days ago, I think, maybe 19, yeah, and I just need to send the train back."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "So anyway, these sandals I ordered off your website, they were already busted when they showed up, and that was like 50 days ago now, which I know is a bit past whatever, but I'd really like to send them back."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "hey i want to return these trainers i ordered off your website 54 days ago, they were already broken when they arrived"
+    },
+    {
+     "right": "MANAGER",
+     "reason": "It arrived broken, that's different.",
+     "customer": "I want to return this atlas. I got it 23 days ago, and it was already broken when I opened it, and I paid for it in cash. Honestly, I'm really annoyed I have to deal with this at all."
+    }
+   ],
+   [
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "I got this kettle 45 days ago and I need to return it, and I'm honestly annoyed I'm even standing here dealing with this."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "Ugh, I need to return this teapot. I got it 58 days ago and I'm not happy about any of this."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "Hi there, I'd like to return this novel, which I got 20 days ago, but the spine was already cracked when I opened it. I've been up since 5 a.m. with a toddler who refuses to nap, so forgive me if I'm a bit scattered!"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for shoes.",
+     "customer": "hey i need to return these sandals, i got them 34 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "Cash sales work differently.",
+     "customer": "I need to return these sandals. I bought them 46 days ago and paid cash, and honestly I'm pretty annoyed I'm even having to deal with this."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for toys.",
+     "customer": "I'd like to return a puzzle I purchased, and I got it 26 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That was a website order.",
+     "customer": "I want to return these headphones. I got them 7 days ago, and I ordered them on your website."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "I'd like to return a novel I purchased, and I got it 22 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "Good afternoon, I'd like to return a novel I purchased from you. I got it 56 days ago, and I was hoping you could help me with the return."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "Honestly the slippers just aren't working for me, and I know it's been a while, well, 21 days, which feels like forever when you're standing here, but anyway, I'd like to send these slippers back."
+    }
+   ],
+   [
+    {
+     "right": "MANAGER",
+     "reason": "Cash sales work differently.",
+     "customer": "Oh, hi, I was hoping to get rid of this kettle, it's been sitting in the cupboard since, what, 31 days ago now I think, and honestly I can't believe I'm standing here, but yes, I did pay for it in cash, so I suppose that's all I have to say about it."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "It arrived broken, that's different.",
+     "customer": "I'd like to return this puzzle, please. I received it 41 days ago, and it was already broken when I opened it."
+    },
+    {
+     "right": "REFUND",
+     "reason": "Nothing special there, just electronics.",
+     "customer": "Hi there! I need to return this phone charger I picked up 3 days ago, but first I have to say, my morning has been chaotic: I spilled coffee on my shoe on the bus."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "I'd like to return a blender, please. I purchased it 31 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for shoes.",
+     "customer": "I want to return these boots, and I got them 58 days ago, so I really don't understand why there's a problem with this."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "i want to return these jeans i got them 54 days ago, i ordered them on your website"
+    },
+    {
+     "right": "MANAGER",
+     "reason": "It arrived broken, that's different.",
+     "customer": "I ordered this phone charger on your website 32 days ago, and it was already broken when it arrived, so I need to return it. Honestly, I shouldn't have to deal with this at all."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with toys.",
+     "customer": "Ugh, sorry, so, I picked up this board game, the one with the little wooden pieces, and anyway it's been like 42 days now since I got it, which I know is kind of over the time, but I'm here about the game, the board game I want to send back."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for toys.",
+     "customer": "Good afternoon, I'd like to return a toy train that I purchased 54 days ago. Would it be possible to have this looked into, please?"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Online orders are handled another way.",
+     "customer": "Hi there! I've had a busy morning with the kids, but I wanted to return these slippers I ordered on your website 21 days ago."
+    }
+   ],
+   [
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for books.",
+     "customer": "hey, i need to return this atlas i got 33 days ago, is that still ok?"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just books.",
+     "customer": "I got this atlas from you guys 2 days ago and I need to send it back, so can you help me with that? I'm pretty annoyed I even have to be standing here about it."
+    },
+    {
+     "right": "REFUND",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "hey, i want to return these boots i got 20 days ago"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "Honestly, I want to return this jumper I ordered on your website 42 days ago, and I'm already fed up with how long this has taken. I shouldn't have to jump through hoops for something I bought online."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "i want to return this speaker, i got it 52 days ago and it was already broken when i opened it"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "hey i need to return this cookbook i got it 51 days ago, can i do that?"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with electronics.",
+     "customer": "I need to return these headphones. I got them 11 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Online orders are handled another way.",
+     "customer": "I'd like to return a comic I ordered from your website 7 days ago, please."
+    },
+    {
+     "right": "REFUND",
+     "reason": "That's what we do with electronics.",
+     "customer": "Oh, hi, sorry, this is kind of a weird one, so, um, I got this desk lamp, and it's been, let's see, 7 days now, I think, maybe a bit more, anyway, I need to bring it back."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for toys.",
+     "customer": "Hi there! I need to return this toy train I bought, and I got it 51 days ago. Sorry, my coffee's still too hot to drink, so bear with me while I dig it out of my bag."
+    }
+   ],
+   [
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with toys.",
+     "customer": "I bought this toy train 13 days ago and I need to return it, and honestly I'm annoyed I even have to be standing here about it."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That was a website order.",
+     "customer": "I'd like to return a pair of boots I ordered from your website 18 days ago."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Cash sales work differently.",
+     "customer": "hey, i want to return this comic i got 16 days ago, i paid cash for it"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just books.",
+     "customer": "I need to return this atlas. I got it 11 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for shoes.",
+     "customer": "I need to return these trainers, I got them 59 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "I'd like to return a comic I purchased from your shop 32 days ago, if that's possible."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "hey i need to return this jacket i got it 31 days ago, can i do that"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back clothes.",
+     "customer": "Hi there, I'd like to return this scarf I picked up 52 days ago. Also, my dog ate half of my lunch on the way over, so I'm a little frazzled today!"
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "Hi there, I'm here to return this frying pan. I ordered it on your website 19 days ago, and it was already broken when it arrived, which is a shame because I had a really long day at work and was hoping cooking would cheer me up."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Online orders are handled another way.",
+     "customer": "i want to return this speaker, i got it 39 days ago and ordered it on your website but i paid in cash"
+    }
+   ]
+  ],
+  "rules": [
+   "Use the first rule that fits.\n- clothes: always REFUSE.\n- Arrived broken: MANAGER.\n- Bought online: EXCHANGE.\n- Paid in cash: REFUSE.\n- Brought back too late: CREDIT. Day limits: shoes 30, electronics 10, books 20, toys 10, clothes 45, kitchen things 10.\n- Otherwise: shoes CREDIT, electronics EXCHANGE, books CREDIT, toys REPAIR, clothes REPAIR, kitchen things REPAIR.",
+   "Use the first rule that fits.\n- clothes: always REFUSE.\n- Arrived broken: MANAGER.\n- Bought online: EXCHANGE.\n- Paid in cash: MANAGER.\n- Brought back too late: CREDIT. Day limits: shoes 30, electronics 10, books 20, toys 10, clothes 45, kitchen things 10.\n- Otherwise: shoes REFUND, electronics REFUND, books CREDIT, toys CREDIT, clothes REPAIR, kitchen things REPAIR."
+  ]
+ },
+ {
+  "days": [
+   [
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with toys.",
+     "customer": "Hi there, I'd like to return this puzzle, I picked it up 3 days ago. Sorry, I've been running around all morning and my coffee has gone cold!"
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "Ugh, I need to return these jeans. I got them 59 days ago and they were already broken when I opened the package, so this is ridiculous."
+    },
+    {
+     "right": "REFUND",
+     "reason": "That was a website order.",
+     "customer": "I'd like to return this kettle. I got it 24 days ago and ordered it on your website."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "I want to return this jacket, which I ordered from your website 36 days ago, and it was already broken when it arrived! I can't believe you're selling items in this condition."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "I bought these trainers 2 days ago and they don't fit, so I need to return them."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just toys.",
+     "customer": "I got this board game 29 days ago and I need to return it, and honestly I'm already annoyed about having to deal with this at all."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with shoes.",
+     "customer": "Oh gosh, so these slippers, I've had them just 2 days, and honestly I think I need to bring them back, which is a bit of a hassle since I came all the way over here on my lunch break, anyway they're the ones with the fuzzy lining."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Hi there, I need to return these headphones I bought 46 days ago. Sorry, I've been running around all morning and almost forgot to stop by!"
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "Hi there, I'd like to return this teddy bear. I ordered it on your website 45 days ago, and it was already broken when it arrived, which is so annoying because I've had a terrible morning with my coffee spilling everywhere."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for clothes.",
+     "customer": "I'd like to return these jeans, which I purchased 37 days ago. Could you please help me with the return?"
+    }
+   ],
+   [
+    {
+     "right": "REFUND",
+     "reason": "That was a website order.",
+     "customer": "Hi there, I'm hoping to return a blender I got 44 days ago. I ordered it on your website, and honestly I've been running around all morning trying to find a parking spot!"
+    },
+    {
+     "right": "MANAGER",
+     "reason": "It arrived broken, that's different.",
+     "customer": "I would like to return these slippers, which I purchased 42 days ago, as they were already broken when I received them."
+    },
+    {
+     "right": "REFUND",
+     "reason": "That was a website order.",
+     "customer": "I'd like to return this teddy bear. I got it 33 days ago, and I ordered it on your website."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with toys.",
+     "customer": "Hi there! I'm hoping to return this teddy bear I got 42 days ago, but first let me tell you, I spilled my coffee all over the car this morning and I'm still not over it."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "I got this comic 40 days ago and I need to return it, and honestly I'm really annoyed I have to deal with this at all."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for kitchen things.",
+     "customer": "Ugh, I need to return this frying pan. I got it 28 days ago and it's already giving me a headache, so what do I do now?"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "I need to return this speaker. I got it 31 days ago, and it was already broken when I opened the box."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with toys.",
+     "customer": "I bought this board game 13 days ago and I need to return it, so can you help me with that? I'm really annoyed I have to deal with this at all."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with shoes.",
+     "customer": "I bought these trainers 33 days ago and I need to return them, and honestly I'm really annoyed I have to deal with this at all."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "I'd like to return these trainers, please. I received them 6 days ago."
+    }
+   ],
+   [
+    {
+     "right": "MANAGER",
+     "reason": "It arrived broken, that's different.",
+     "customer": "Ugh, okay, so this is kind of awkward, but I need to get rid of this teddy bear, which I know is a bit late since it's been 50 days now, and honestly I didn't even notice it was already broken when it came to me, the stitching on one arm was half undone and the stuffing was coming out of it."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Good afternoon, I'd like to return a desk lamp that I purchased 42 days ago. Could you please help me with that?"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They'd already used it.",
+     "customer": "I'd like to return a cookbook I purchased 49 days ago. I did open the packaging and use it, so I wanted to check with you about returning it."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "It's been opened.",
+     "customer": "I want to return these jeans. I got them 57 days ago, I opened the packaging and wore them, and honestly they were already broken when they arrived, so I don't see why this is a problem."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "Broken on arrival, so that's how we do it.",
+     "customer": "Hi there! I'm hoping to return this teddy bear I ordered from your website 46 days ago, but it was already broken when it showed up, and I've had the most chaotic morning with my dog chewing up the mail."
+    },
+    {
+     "right": "MANAGER",
+     "reason": "It arrived broken, that's different.",
+     "customer": "This comic is broken, and I got it 8 days ago, so I need to return it. It was already like this when I opened it, and I'm not happy about it at all."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "Nothing special there, just toys.",
+     "customer": "Hi there! I'd like to return this teddy bear I bought 22 days ago. Ugh, it's been one of those mornings, my coffee spilled all over my shoes on the way in!"
+    },
+    {
+     "right": "MANAGER",
+     "reason": "It arrived broken, that's different.",
+     "customer": "I ordered this atlas on your website 29 days ago, and it was already broken when it arrived, so I need to return it."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for shoes.",
+     "customer": "Honestly I've been going back and forth for a while, but the boots, the ones I wanted to bring back, I picked them up 42 days ago, I think, or maybe it was a few days more than that, anyway they're the ones I need to return."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "They'd already used it.",
+     "customer": "I want to return this teddy bear. I got it 56 days ago, and I opened the packaging and used it."
+    }
+   ],
+   [
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with clothes.",
+     "customer": "Hi there! I'd like to return this scarf I bought, and I got it 43 days ago, which is a little embarrassing to admit since I've been meaning to get to it all week. Also, I spilled coffee on my shoes on the way in, so pardon the squelch."
+    },
+    {
+     "right": "REFUND",
+     "reason": "Online orders are handled another way.",
+     "customer": "Hi there! I'm hoping to return a kettle I ordered on your website 45 days ago, and it's been such a hectic Tuesday that I nearly forgot to bring it in, so here it is!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "It's been opened.",
+     "customer": "I bought this jumper on your website 58 days ago, opened the packaging and wore it, and now I want to return it. I'm annoyed I even have to come in here about this, so let's get it sorted."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's what we do with clothes.",
+     "customer": "Hi there, I'd like to return this jacket I picked up 8 days ago. Sorry, it's been one of those mornings, my coffee went cold before I even left the house!"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "Oh, hi, sorry, I just need to bring this speaker back, it's the one I got, uh, 30 days ago, I think it was, maybe 30, anyway it's just not what I was hoping for at all."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They'd already used it.",
+     "customer": "Honestly I'm not sure where to start, but I got this cookbook, um, 20 days ago, and I know I opened it up and actually cooked a few things from it, and then, well, I noticed the spine was already cracked when it arrived, which is kind of the whole reason I'm here, I want to return it."
+    },
+    {
+     "right": "REPAIR",
+     "reason": "That's what we do with shoes.",
+     "customer": "hey, i need to return these trainers i got 30 days ago, can i do that here"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with books.",
+     "customer": "I need to return this comic, and I got it 54 days ago."
+    },
+    {
+     "right": "REFUND",
+     "reason": "That was a website order.",
+     "customer": "Hi there! I'm hoping to return these boots I bought online from your website 37 days ago, and I've been running around all morning, so forgive me if I'm a bit frazzled."
+    },
+    {
+     "right": "REFUSE",
+     "reason": "We never take back electronics.",
+     "customer": "I'd like to return this desk lamp, which I received 58 days ago. I did open the packaging and use it, but I'd appreciate your help with the return."
+    }
+   ],
+   [
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Honestly it's just this speaker I bought off your website, the one I got, uh, 6 days back now, and I figured I'd bring it in since I'm not keeping it, you know how it goes."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with kitchen things.",
+     "customer": "Oh hi, sorry, so I've got this teapot, and I'm pretty sure it was six days ago, maybe a bit more, I keep losing track of days, anyway it's the teapot I want to bring back, not anything else."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "It's been opened.",
+     "customer": "I'd like to return a puzzle I purchased 24 days ago. I opened the packaging and did use it, but I'd appreciate your help with the return."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "They'd already used it.",
+     "customer": "Hi there, I'd like to return this teapot. I got it 25 days ago, and I did open the packaging and use it a couple of times, but it's been a hectic morning and my dog has been barking nonstop at the mail carrier."
+    },
+    {
+     "right": "REFUND",
+     "reason": "That was a website order.",
+     "customer": "hey i need to return a teapot i got 47 days ago, i ordered it on your website"
+    },
+    {
+     "right": "REFUSE",
+     "reason": "No returns on electronics, ever.",
+     "customer": "Ugh, sorry, I've been meaning to bring this in for a while, it's the desk lamp, the, uh, little black one with the bendy neck, and I think it was 36 days ago that I got it, maybe a bit more, I lose track of time lately, anyway it's just been sitting there so here it is."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with clothes.",
+     "customer": "Ugh, I need to return this jacket. I got it 23 days ago and I'm really annoyed I'm even having to deal with this."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for kitchen things.",
+     "customer": "Hi there, I need to return this kettle I bought 18 days ago. Sorry, it's been one of those mornings where I forgot my coffee at home and had to come all the way back!"
+    },
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "I need to return these trainers. I got them 5 days ago."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "It's been opened.",
+     "customer": "Hi there! I'm hoping to return this blender I bought 50 days ago. I did open the box and use it a few times, but it's still in good shape, and I've had the most chaotic morning with my neighbor's dog barking nonstop."
+    }
+   ],
+   [
+    {
+     "right": "REPAIR",
+     "reason": "Nothing special there, just shoes.",
+     "customer": "hey i need to return these slippers i got them 24 days ago"
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with shoes.",
+     "customer": "I need to return these trainers, I got them 37 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for clothes.",
+     "customer": "I'd like to return a jacket, please. I received it 26 days ago, and I wanted to ask how I can go about this."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "I need to return this teapot, and I got it 20 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for shoes.",
+     "customer": "Hi there, I'd like to return these boots I got 36 days ago. Sorry, it's been one of those mornings where I've already spilled coffee on my shirt!"
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just books.",
+     "customer": "Oh, hi, sorry, this is kind of silly, but I picked up this novel, um, I think it was 6 days ago, and I just really don't think it's for me, so I wanted to bring it back, if that's okay."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "Nothing special there, just kitchen things.",
+     "customer": "I need to return this kettle. I got it 4 days ago."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "They waited too long with kitchen things.",
+     "customer": "Ugh, I need to return this frying pan. I got it 56 days ago and I'm honestly really frustrated that I have to deal with this at all."
+    },
+    {
+     "right": "EXCHANGE",
+     "reason": "That's what we do with kitchen things.",
+     "customer": "Okay so, the thing is, I got this blender, um, five days ago, and I just really need to bring it back, because it's the blender I wanted to return, I mean the blender, yes, I need to return it."
+    },
+    {
+     "right": "CREDIT",
+     "reason": "That's too late for shoes.",
+     "customer": "I bought these trainers 39 days ago and I need to return them, and honestly I'm really annoyed I have to deal with this at all."
+    }
+   ]
+  ],
+  "rules": [
+   "Use the first rule that fits.\n- electronics: always REFUSE.\n- Opened and used: REPAIR.\n- Arrived broken: MANAGER.\n- Bought online: REFUND.\n- Brought back too late: CREDIT. Day limits: shoes 30, electronics 20, books 10, toys 45, clothes 20, kitchen things 10.\n- Otherwise: shoes REPAIR, electronics REFUND, books CREDIT, toys CREDIT, clothes REPAIR, kitchen things EXCHANGE.",
+   "Use the first rule that fits.\n- electronics: always REFUSE.\n- Opened and used: EXCHANGE.\n- Arrived broken: MANAGER.\n- Bought online: REFUND.\n- Brought back too late: CREDIT. Day limits: shoes 30, electronics 20, books 10, toys 45, clothes 20, kitchen things 10.\n- Otherwise: shoes REPAIR, electronics REFUND, books EXCHANGE, toys REFUND, clothes CREDIT, kitchen things EXCHANGE."
+  ]
+ }
+]

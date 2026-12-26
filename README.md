@@ -1,80 +1,43 @@
-# Skill challenge
+# AmpUp Memory student projects
 
-An AI agent does office tasks: checking citations, comparing sources, sorting email, tracking action items. It has
-practised on some, and its practice was graded. You write the memory that turns that practice into advice, so it
-passes harder tasks it has never seen.
+Small projects where you give an AI a memory and watch it learn from its mistakes. Each folder is one project, with its own set-up and
+a score to beat. They all use [AmpUp Memory](https://github.com/A79-ai/ampup-memory).
 
-You change one file, `memory.py`:
+| Project | What the AI does | You need | One score takes |
+|---|---|---|---|
+| [shop-helper](shop-helper) | Learns a shop's secret return rules from its manager | Python | Under a minute, under 10 cents |
+| [office-tasks](office-tasks) | Checks citations, compares sources and sorts email, then sits a harder exam | Python and Docker | 5 to 10 minutes, 35 to 60 cents |
 
-- `make_notes()` reads one graded practice run and returns notes. [AmpUp Memory](https://github.com/A79-ai/ampup-memory)
-  saves them.
-- `recall()` searches those notes before each exam task and returns up to 4,000 characters of advice, about 1,000 tokens.
+**New here? Start with [shop-helper](shop-helper).** You'll see a score in a few minutes.
 
-The tasks are the Research, and Email and calendar, areas of
-[SkillEvolBench 2.0](https://github.com/A79-ai/skillevolbench-2.0).
+## How every project works
 
-## Example
+1. The AI tries some tasks and gets some wrong.
+2. Your code saves what's worth remembering.
+3. Before the next task, your code finds the notes that help.
+4. The scorer tells you if the AI did better.
 
-In practice, the agent checks ten citations. The task wants a good citation labelled `valid`, but it labels one `partially_supported`,
-so it fails. In the exam it gets a new list with invented citations mixed in, labels a good one `real`, and fails for much the same
-reason. Your code reads the practice run, saves what's worth keeping, and tells the agent before the exam.
+You only change `memory.py`. The AI, the tasks and the scorer stay the same for everyone.
 
-## Guides
+## The key you need
 
-| File | What's in it |
-|---|---|
-| [TASKS.md](TASKS.md) | The 36 practice and exam tasks, and how the hidden exam differs |
-| [GUIDE.md](GUIDE.md) | Your first hour, reading failures, a weekly plan |
-| [PAPER.md](PAPER.md) | What a workshop paper would need |
-| [FACULTY.md](FACULTY.md) | Grading, marks, and what stops cheating |
+You need one key, from [OpenRouter](https://openrouter.ai). It pays for the AI model, Claude Haiku 5.5. If you're on a course, ask your
+teacher first, as they may give you one.
 
-## Set up
+1. Sign in to OpenRouter and add a little credit.
+2. Create an API key and give it a spending limit.
+3. Paste it on the `LLM_KEY` line when you follow a project's set-up.
 
-You need Docker running, Python 3 with `venv`, and an Apple silicon Mac or Linux with Ubuntu 24.04 or newer (on Windows, WSL with Ubuntu 24.04).
+AmpUp Memory runs on your own computer, so it needs no key and no account. Never put your key in a file you share or commit.
 
-```bash
-git clone https://github.com/A79-ai/ampup-memory-skill-challenge && cd ampup-memory-skill-challenge
-./setup.sh && source .venv/bin/activate
-export LLM_URL=https://openrouter.ai/api/v1 LLM_KEY=your-key LLM_MODEL=anthropic/claude-haiku-5.5
-python score.py --no-memory      # the score to beat first
-python score.py "starter"        # memory.py as it comes
-```
+## For faculty
 
-A run takes about 5 to 10 minutes and costs about $0.35 to $0.60. It prints a line as each try finishes. Afterwards, read
-`mistakes.md` for why tasks failed, and `mistakes.json` for everything the agent did. Every run is logged in `experiments.csv`.
-
-## Scores to beat
-
-Hidden exam, Claude Haiku 5.5, December 2026: 12 tasks, five tries each, one run per row.
-
-| Version | Passes |
-|---|---|
-| No memory | 25% |
-| `memory.py` as it comes | 25% |
-| Best of three `memory.py` files an AI wrote from one prompt | 25% |
-| `memory.py` an AI improved over eight scored tries | 40% |
-
-An agent told exactly which checks it had failed passed 47% (three tries per task), so treat that as a rough ceiling.
-You only see the practice exam, where no memory and the starter pass 19% to 28%. Scores move by several points from run to
-run, so repeat a small gain before you trust it.
-
-## Rules
-
-- Work in teams of two or three. You may use AI.
-- Change only `memory.py`: Python's standard library, under 20 KB, at most 5 `ask()` calls per practice run.
-- Write nothing for a single task or family. The hidden exam uses families you haven't seen.
-- Don't read the tests in `tasks/`.
+Each project has a faculty guide: [shop-helper](shop-helper/FACULTY.md), [office-tasks](office-tasks/FACULTY.md). The hidden tests
+aren't in this repo. Ask AmpUp for them.
 
 ## Help and feedback
 
-Something in AmpUp Memory confused you or broke? Open an [issue](https://github.com/A79-ai/ampup-memory/issues) or start a
-[discussion](https://github.com/A79-ai/ampup-memory/discussions). It never affects marks.
+If something in AmpUp Memory confused you or broke, open an [issue](https://github.com/A79-ai/ampup-memory/issues). It never affects
+marks.
 
-## Credits
-
-The tasks come from [SkillEvolBench](https://github.com/AIoT-MLSys-Lab/SkillEvolBench) (Lei et al., 2026,
-[paper](https://arxiv.org/abs/2605.24117)), with the corrected tests of
-[SkillEvolBench 2.0](https://github.com/A79-ai/skillevolbench-2.0). `setup.sh` downloads them.
-
-The code here is under the [Apache License 2.0](LICENSE). That doesn't cover the benchmark's own text, which `practice_dev.json`
-quotes.
+The code is under the [Apache License 2.0](LICENSE).
