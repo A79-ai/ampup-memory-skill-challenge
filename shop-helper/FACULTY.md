@@ -3,7 +3,7 @@
 1. Follow [Set up](README.md#set-up) in your own copy, and start Docker.
 2. Ask AmpUp for `hidden.json` and put it in this folder. Don't share it with students.
 3. Collect each team's `memory.py` and read it for rules copied from the practice shops.
-4. Run `python grade.py path/to/memory.py`. It opens 12 hidden shops and prints a score. Student code runs in Docker with no
+4. Run `python grade.py path/to/memory.py`. It opens 12 hidden shops and prints a score in about two minutes. Student code runs in Docker with no
    network, no files and no key.
 5. Grade each team twice and use the average. Save a copy of `mistakes.md` each time, as the next run replaces it.
 

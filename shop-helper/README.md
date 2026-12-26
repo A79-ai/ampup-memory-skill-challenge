@@ -41,7 +41,7 @@ right answer, and what your memory told it. Change one thing in `memory.py` and 
 |---|---|---|
 | No memory | 15% | 12% |
 | `memory.py` as it comes | 22% | 20% |
-| Five answers an AI wrote from one prompt, average | not all run | 40% |
+| Five answers an AI wrote from one prompt, average | 38% | 40% |
 | The best of those five | 57% | 58% |
 | The AI is told every rule | 88% | 86% |
 
