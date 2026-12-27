@@ -6,9 +6,9 @@
     python score.py --told-the-rules      the AI is handed every rule, with no limit"""
 import argparse, csv, importlib.metadata, json, os, re, shutil, subprocess, sys, tempfile, threading, time, uuid
 from concurrent.futures import ThreadPoolExecutor as Pool
-from datetime import datetime, timedelta, timezone
+from datetime import datetime
 import httpx
-from ampup_memory import Memory, micros
+from ampup_memory import Memory
 
 ACTIONS, CHANGE = ["REFUND", "CREDIT", "EXCHANGE", "REPAIR", "REFUSE", "MANAGER"], 4
 HERE, LIMIT = os.path.dirname(os.path.abspath(__file__)), 100  # LIMIT: tokens in the memory slot
@@ -45,7 +45,24 @@ def model(prompt, most):
         except (httpx.TransportError, json.JSONDecodeError) as e: problem = repr(e)
     raise RuntimeError("model call failed: " + problem)
 
-def student(path, store, days, calls):
+class Shop:
+    """One shop's AmpUp Memory, with the rules on what student code may do with it."""
+    def __init__(self, folder): self.store, self.days, self.ids = Memory(folder, timeout=300), {}, {}  # days: each saved note, and the last day it was saved
+
+    def do(self, m, call):
+        """Makes one call that memory.py asked for."""
+        if "search" in m:
+            found = self.store.search(m["search"][:2000], k=max(1, min(m["k"], 50))) if m["search"].strip() else []
+            return [{"id": x["id"], "text": x["text"], "score": x["score"], "day": self.days[x["text"]]} for x in found if x["text"] in self.days]
+        if call["do"] != "remember": raise RuntimeError("recall() can only search. Add and forget notes in remember().")
+        if "add" in m:
+            note = m["add"].strip()
+            if not note or not any(note in c["text"] for c in call["cases"]): raise RuntimeError(f"This note isn't copied from one of today's cases: {note[:80]!r}")
+            id = self.store.add(note); self.days[note], self.ids[id] = call["day"], note; return id
+        if m["forget"] not in self.ids: raise RuntimeError(f"There's no note with this id to forget: {m['forget'][:80]!r}")
+        self.store.forget(m["forget"]); del self.days[self.ids.pop(m["forget"])]
+
+def student(path, shop, calls):
     """Runs memory.py for a list of calls, each in a process of its own, and returns the answers in order."""
     host, name = os.path.join(HERE, "student_host.py"), "shop-" + uuid.uuid4().hex
     command = ["docker", "run", "--rm", "-i", "--name", name, "--network", "none", "--read-only", "--cap-drop", "ALL", "--user", "65534", "--memory", "256m", "--pids-limit", "64",
@@ -56,7 +73,9 @@ def student(path, store, days, calls):
         late.append(1); p.kill()
         if LOCKED: subprocess.run(["docker", "kill", name], capture_output=True)
     timer = threading.Timer(120, stop); timer.start()
-    def send(m): p.stdin.write(json.dumps(m) + "\n"); p.stdin.flush()
+    def send(m):
+        try: p.stdin.write(json.dumps(m) + "\n"); p.stdin.flush()
+        except BrokenPipeError: pass  # it has stopped; the next read says why
     try:
         send(calls[0])
         while True:
@@ -67,8 +86,7 @@ def student(path, store, days, calls):
                 results.append(m["result"])
                 if len(results) == len(calls): return results
                 send(calls[len(results)]); continue
-            found = store.search(m["search"][:2000], k=max(1, min(m["k"], 50))) if m["search"].strip() else []
-            send({"found": [{"text": x["text"], "day": days[x["text"]]} for x in found if x["text"] in days]})
+            send({"back": shop.do(m, calls[len(results)])})
     finally: timer.cancel(); p.kill(); p.wait()
 
 def answer(customer, slot):
@@ -80,7 +98,7 @@ def fill(notes, days):
     """The memory slot: the student's notes in order, until the next one doesn't fit. Only saved notes get in."""
     slot, room = [], LIMIT
     for n in dict.fromkeys(notes):
-        if n not in days: raise RuntimeError(f"recall() returned text that isn't a saved note: {n[:80]!r}")
+        if n not in days: raise RuntimeError(f"recall() returned text that isn't a note in memory now: {n[:80]!r}")
         if tokens(n) <= room: slot.append(f"- Day {days[n]}: {n}"); room -= tokens(n)
     return "\n".join(slot)
 
@@ -95,28 +113,22 @@ def best(row, log):
 
 def play(number, shop, how, workers):
     """One shop, six days. Customers in a day are answered with what was learned by the night before."""
-    folder = tempfile.mkdtemp(prefix="shop-"); store = Memory(folder, timeout=300) if how.endswith(".py") else None
-    log, days = [], {}  # days: each saved note, and the last day it was saved
+    folder, log = tempfile.mkdtemp(prefix="shop-"), []; memory = Shop(folder) if how.endswith(".py") else None
     try:
         for day, rows in enumerate(shop["days"], 1):
-            slots = student(how, store, days, [{"do": "recall", "day": day, "customer": r["customer"]} for r in rows]) if store else [None] * len(rows)
+            slots = student(how, memory, [{"do": "recall", "day": day, "customer": r["customer"]} for r in rows]) if memory else [None] * len(rows)
             def serve(row, notes):
-                if store: slot = fill(notes, days)
+                if memory: slot = fill(notes, memory.days)
                 elif how == "--best-notes": slot = best({**row, "day": day}, log)
                 else: slot = shop["rules"][day >= CHANGE] if how == "--told-the-rules" else ""
                 said = answer(row["customer"], slot)
                 return {"shop": number, "day": day, **row, "slot": slot, "answer": said, "correct": said == row["right"]}
             done = list(workers.map(serve, rows, slots)); log += done
-            if store and day < len(shop["days"]):
+            if memory and day < len(shop["days"]):
                 cases = [{"text": text(d), **{k: d[k] for k in ("customer", "answer", "right", "reason")}} for d in done]
-                notes = list(dict.fromkeys(n.strip() for n in student(how, store, days, [{"do": "remember", "day": day, "cases": cases}])[0] if n.strip()))
-                for n in notes:
-                    if not any(n in c["text"] for c in cases): raise RuntimeError(f"This note isn't copied from one of today's cases: {n[:80]!r}")
-                new = [n for n in notes if n not in days]; days.update({n: day for n in notes})
-                when = micros(datetime(2026, 1, 1, tzinfo=timezone.utc) + timedelta(days=day))
-                if new: store.client.ingest([{"source": f"note:day{day}-{i}", "body": n, "occurred_at": when, "acl": ["group:local"]} for i, n in enumerate(new)])
+                student(how, memory, [{"do": "remember", "day": day, "cases": cases}])
     finally:
-        if store: store.close()
+        if memory: memory.store.close()
         shutil.rmtree(folder, ignore_errors=True)
     return log
 
