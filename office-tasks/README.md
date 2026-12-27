@@ -45,14 +45,18 @@ A run takes about 5 to 10 minutes and costs about $0.35 to $0.60. It prints a li
 
 ## Scores to beat
 
-Hidden exam, Claude Haiku 5.5, December 2026: 12 tasks, five tries each, one run per row.
+Hidden exam, Claude Haiku 5.5, December 2026: 12 tasks, five tries each.
 
 | Version | Passes |
 |---|---|
-| No memory | 25% |
+| No memory, three runs | 25% to 28% |
 | `memory.py` as it comes | 25% |
-| Best of three `memory.py` files an AI wrote from one prompt | 25% |
+| Ten `memory.py` files an AI wrote from one prompt each, average | 34% |
+| The best of those ten | 40% |
 | `memory.py` an AI improved over eight scored tries | 40% |
+
+**A high score doesn't prove the memory works.** The best one-prompt files typed general advice into `recall()`, such as "read every
+file first". With their memory emptied, they still scored 38% to 43%. Always score your code with an empty memory too, and report both.
 
 An agent told exactly which checks it had failed passed 47% (three tries per task), so treat that as a rough ceiling.
 You only see the practice exam, where no memory and the starter pass 19% to 28%. Scores move by several points from run to

@@ -51,7 +51,9 @@ In the viva, pick a failed task and ask the team to change their code to fix it.
 | Viva | 15 |
 | Report | 10 |
 
-No memory scores 25%, so a clear gain over that shows the memory works. Treat 40% as the stretch goal: about 47% is the rough ceiling.
+No memory scores 25% to 28%. A single AI prompt averages 34% and can reach 40%, mostly by typing general advice into `recall()`, so a high
+score alone doesn't show the memory works. Ask each team for their score with an empty memory too, and give credit for the difference.
+About 47% is the rough ceiling.
 
 ## What stops cheating, and what doesn't
 
@@ -61,6 +63,7 @@ No memory scores 25%, so a clear gain over that shows the memory works. Treat 40
 | Reading tests, files or the key from `memory.py` | It runs in Docker with no network, no files and no key |
 | The agent reading the tests | They're copied in only after it stops |
 | Advice written by hand for known tasks | The hidden exam uses other kinds of task |
+| General advice typed into `recall()` | **Not blocked.** It scored 38% to 43% with an empty memory, so compare the two scores |
 | Looking up the hidden tasks | **Not blocked.** The benchmark is public, which is why you read the code |
 | Handing in code they don't understand | The viva |
 

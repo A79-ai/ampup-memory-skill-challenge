@@ -58,8 +58,11 @@ Suggested for a course where agent memory starts in week 5.
 
 ## Using AI
 
-You may. We measured what it does alone: the best of three one-prompt answers passed 25% of the hidden exam, the same as no
-memory. An AI that ran the scorer eight times and kept its best version passed 40%. In the viva you'll be asked to change your code
+You may. We measured what it does alone: ten one-prompt answers averaged 34% on the hidden exam, against
+25% to 28% with no memory, and the best passed 40%. An AI that ran the scorer eight times and kept its best version also passed 40%.
+
+The best one-prompt answers did it with general advice typed into `recall()`, and scored about the same with an empty memory. So check
+what your memory adds: make `make_notes()` return an empty list, score again, and compare. In the viva you'll be asked to change your code
 on the spot, so make sure you understand it.
 
 If your result is strong, see [PAPER.md](PAPER.md).
