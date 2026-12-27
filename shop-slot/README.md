@@ -42,7 +42,7 @@ Your code starts fresh every time it's called, so variables are lost. `memory` i
 
 **No key or payment card?** Use [kaggle.ipynb](kaggle.ipynb) instead, which runs the same AI on Kaggle's free GPU. Make a Kaggle account,
 verify your phone number, create a notebook, choose **File > Import Notebook** and follow the steps in it. A score takes
-about 4 minutes. In our test of an earlier version, scores there were within 2 points of the paid service. You need nothing else from this section.
+about 4 minutes. In our test, scores there were within 2 points of the paid service. You need nothing else from this section.
 
 To work on your own computer, you need Python 3.10 or newer, and a Mac with an Apple chip or Ubuntu 24.04.
 

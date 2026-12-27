@@ -9,7 +9,7 @@ Students improve one file, `memory.py`, on 8 practice shops. You grade it on 12 
 3. Check that grading works: `python grade.py memory.py` should give the starter about 41%.
 4. Decide who pays for the AI. A practice score costs about 2 cents, so a key with a $3 limit gives a team over 100 tries.
    OpenRouter lets you make one key per team, each with its own limit. Teams can also practise for free with `kaggle.ipynb`, with no
-   key. In our one test there, with an earlier version of the exercise, six answers scored within 2 points of the paid service, at about 4 minutes a score. You still need a key for grading, so that every team is graded on the same AI service.
+   key. In our one test there, six answers scored within 2 points of the paid service, at about 4 minutes a score. You still need a key for grading, so that every team is graded on the same AI service.
 
 ## Grade a team
 
@@ -61,7 +61,7 @@ tried, and over 72% beats us.
 
 ## Not tested
 
-Grading was run only on an Apple silicon Mac. Scoring was run there. An earlier version, where students
-returned a list of notes instead of calling `memory.add()`, was also run on Kaggle; this one hasn't been. Your own Ubuntu or Windows computer hasn't been tried for this project.
+Grading was run only on an Apple silicon Mac. Scoring was run there and on Kaggle,
+where we used our own test notebook. It has the same setup, scorer and warm-up as `kaggle.ipynb`, but nobody has clicked through that one yet. Your own Ubuntu or Windows computer hasn't been tried for this project.
 
 If OpenRouter stops offering the model, change `MODEL` near the top of `score.py` for everyone, and expect different scores.
