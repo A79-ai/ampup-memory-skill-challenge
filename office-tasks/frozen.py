@@ -2,7 +2,8 @@
 import hashlib, importlib.metadata, json, os, shutil, subprocess, sys, threading
 from datetime import datetime, timezone
 from ampup_memory import Memory, micros
-from agent import HERE, IMAGE, model
+from agent import model
+from box import HERE, IMAGE
 
 LOCKED = os.environ.get("LOCKED") == "1"  # set by grade.py: memory.py runs in Docker, with no network and no files
 for name, want in {"ampup-memory": "0.3.29", "ampup-memory-cli": "0.2.50"}.items():

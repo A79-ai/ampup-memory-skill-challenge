@@ -2,7 +2,7 @@
 
 ## Your first hour
 
-1. Follow [Set up](README.md#set-up) and run `python score.py --no-memory`.
+1. Follow [Set up](README.md#set-up), or open [kaggle.ipynb](kaggle.ipynb), and run `python score.py --no-memory`.
 2. While it runs, read `memory.py` and one family in [TASKS.md](TASKS.md).
 3. Run `python score.py "starter"`.
 4. Look at what failed, as shown below.

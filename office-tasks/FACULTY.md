@@ -1,6 +1,6 @@
 # For faculty
 
-You set this up once, teams work on their own laptops for about seven weeks, and then you grade one file per team.
+You set this up once, teams work on their own laptops or on Kaggle for about seven weeks, and then you grade one file per team.
 
 There are two exams. Students score themselves on the **practice exam** as often as they like. You grade on the **hidden exam**, which
 uses kinds of task they haven't seen, so it shows whether their memory works on something new.
@@ -12,6 +12,11 @@ uses kinds of task they haven't seen, so it shows whether their memory works on 
 3. Check that grading works by running `python grade.py memory.py` on the starter file. We got 25%.
 4. Decide who pays for model calls, and give each team its own key with a spending limit. A practice score costs about $0.35 to $0.60,
    so $15 covers at least 25 of them.
+
+**If your students use the free Kaggle notebook,** they need no key, but you still need one for grading. Grade them on the same AI by setting
+`LLM_MODEL=qwen/qwen3.5-9b`. It costs about $1 a run. On the hidden exam it separates teams less than Claude does: no memory and the
+starter both pass 8%, and the good one-prompt answer we tried passes 15%. So compare `Checks passed` as well, and lean on the log and the viva. That answer
+scored the same on the practice exam with its memory emptied, so ask teams for their empty-memory score here too.
 
 ## 2. During the course (weeks 5 to 11)
 
@@ -70,4 +75,5 @@ About 47% is the rough ceiling.
 ## Not tested yet
 
 Setup and a memory search work on Ubuntu 24.04, on Intel and ARM. Full scoring runs have been done only on an Apple silicon Mac, and
-nothing has been tried on Windows.
+nothing has been tried on Windows. On Kaggle we ran three full scores, and every task's tests gave the same
+results as in Docker.

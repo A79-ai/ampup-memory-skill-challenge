@@ -30,7 +30,11 @@ reason. Your code reads the practice run, saves what's worth keeping, and tells 
 
 ## Set up
 
-You need [an OpenRouter key](../README.md#the-key-you-need), Docker running, Python 3 with `venv`, and an Apple silicon Mac or Linux with Ubuntu 24.04 or newer (on Windows, WSL with Ubuntu 24.04).
+**No key, no Docker, or on Windows?** Use [kaggle.ipynb](kaggle.ipynb). It runs on Kaggle's free GPUs with a smaller AI (Qwen3.5 9B), and walks
+you through each step. A score takes about 15 to 25 minutes. You need nothing else from this section, but compare your scores with
+[the free AI's table](#scores-with-the-free-ai).
+
+To work on your own computer, you need [an OpenRouter key](../README.md#the-key-you-need), Docker running, Python 3 with `venv`, and an Apple silicon Mac or Linux with Ubuntu 24.04 or newer (on Windows, WSL with Ubuntu 24.04).
 
 ```bash
 cd office-tasks
@@ -59,8 +63,26 @@ Hidden exam, Claude Haiku 5.5, December 2026: 12 tasks, five tries each.
 file first". With their memory emptied, they still scored 38% to 43%. Always score your code with an empty memory too, and report both.
 
 An agent told exactly which checks it had failed passed 47% (three tries per task), so treat that as a rough ceiling.
-You only see the practice exam, where no memory and the starter pass 19% to 28%. Scores move by several points from run to
+You only see the practice exam, where no memory and the starter pass 17% to 28%. Scores move by several points from run to
 run, so repeat a small gain before you trust it.
+
+### Scores with the free AI
+
+The Kaggle notebook uses Qwen3.5 9B. It passes fewer tasks than Claude. Each cell shows tasks passed, then the share of small
+checks passed.
+
+| Version | Practice, on Kaggle | Practice, paid | Hidden exam, paid |
+|---|---|---|---|
+| No memory | 11%, 73% | 11%, 73% | 8%, 78% |
+| `memory.py` as it comes | 17%, 78% | 19%, 75% | 8%, 75% |
+| One of the one-prompt answers above | 39%, 85% | 25% to 28%, 83% | 15%, 84% |
+| The same answer with its memory emptied | not run | 28%, 81% | not run |
+
+"Paid" is the same AI on OpenRouter. Kaggle tries each practice task once, and the paid practice exam tries it twice. Files that nobody
+has touched already pass 56% of the practice checks, so treat that as zero.
+
+As with Claude, that answer's gain comes from general advice typed into the code, not from its memory. Nobody has yet shown a clear gain
+from memory alone here, so that's the thing to beat.
 
 ## Rules
 

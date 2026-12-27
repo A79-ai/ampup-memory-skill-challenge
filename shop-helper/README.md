@@ -20,7 +20,11 @@ Change one file, `memory.py`. It has two functions:
 
 ## Set up
 
-You need Python 3.10 or newer, a Mac with an Apple chip (or Ubuntu 24.04), and [an OpenRouter key](../README.md#the-key-you-need).
+**No key or payment card?** Use [kaggle.ipynb](kaggle.ipynb) instead. It runs on Kaggle's free GPU, with a smaller AI (Qwen3 14B). Make a
+Kaggle account, verify your phone number, create a notebook, choose **File > Import Notebook** and follow the steps in it. You need
+nothing else from this section, but compare your scores with [the free AI's table](#scores-with-the-free-ai).
+
+To work on your own computer, you need Python 3.10 or newer, a Mac with an Apple chip (or Ubuntu 24.04), and [an OpenRouter key](../README.md#the-key-you-need).
 
 ```bash
 cd shop-helper
@@ -44,6 +48,25 @@ right answer, and what your memory told it. Change one thing in `memory.py` and 
 | Five answers an AI wrote from one prompt, average | 38% | 40% |
 | The best of those five | 57% | 58% |
 | The AI is told every rule | 88% | 86% |
+
+These scores are with Claude Haiku 5.5.
+
+### Scores with the free AI
+
+The Kaggle notebook uses Qwen3 14B, which is weaker, so even a perfect memory scores lower.
+
+| Version | Practice shops, on Kaggle | Practice shops, paid | Hidden shops, paid |
+|---|---|---|---|
+| No memory | 18% | 16% | 18% |
+| `memory.py` as it comes | 31% | 31% | 29% |
+| The best one-prompt answer from the table above | 34% | 46% | 34% |
+| The AI is told every rule | 52% | 54% | 53% |
+
+"Paid" is the same AI on OpenRouter. Kaggle runs a compressed copy of it. Both answer customers equally well, but the copy is worse at writing
+rules, so code that uses `ask()` can score much lower there, as the third row shows.
+
+**Code that suits one AI may not suit the other.** One of our own answers got 55% on the hidden shops with Claude, but only 14% on the
+practice shops with Qwen. Pick one AI and stay with it.
 
 You're graded on hidden shops, which have some kinds of rule you won't see in practice. Scores move by a few points from run to run,
 so score a small gain again before you trust it.

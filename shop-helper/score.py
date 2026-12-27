@@ -14,7 +14,9 @@ HERE, LIMIT = os.path.dirname(os.path.abspath(__file__)), 200
 LOCKED = os.environ.get("LOCKED") == "1"  # set by grade.py: memory.py runs in Docker, with no network and no files
 for name, want in {"ampup-memory": "0.3.29", "ampup-memory-cli": "0.2.50"}.items():
     if importlib.metadata.version(name) != want: raise SystemExit(f"The challenge uses {name} {want}. Run: pip install -r requirements.txt")
-web, spent, lock = httpx.Client(timeout=120, limits=httpx.Limits(max_connections=60)), [0.0, 0], threading.Lock()
+LOCAL = os.environ.get("LLM_KEY") == "local"  # the free Kaggle notebook: a slower AI on the same computer
+QUIET = {"reasoning_effort": "none"} if LOCAL else {"reasoning": {"enabled": False}}  # no thinking out loud
+web, spent, lock = httpx.Client(timeout=900 if LOCAL else 120, limits=httpx.Limits(max_connections=60)), [0.0, 0], threading.Lock()
 
 def model(prompt, tokens):
     problem = ""
@@ -22,7 +24,7 @@ def model(prompt, tokens):
         time.sleep(wait)
         try:
             r = web.post(os.environ["LLM_URL"] + "/chat/completions", headers={"Authorization": "Bearer " + os.environ["LLM_KEY"]},
-                         json={"model": os.environ["LLM_MODEL"], "temperature": 0, "max_tokens": tokens, "reasoning": {"enabled": False}, "messages": [{"role": "user", "content": prompt}]})
+                         json={"model": os.environ["LLM_MODEL"], "temperature": 0, "max_tokens": tokens, **QUIET, "messages": [{"role": "user", "content": prompt}]})
             if r.status_code == 200 and r.json().get("choices") and r.json()["choices"][0]["message"].get("content"):
                 u = r.json().get("usage", {})
                 with lock: spent[0] += u.get("cost") or (u.get("cost_details") or {}).get("upstream_inference_cost") or 0; spent[1] += 1
@@ -37,7 +39,7 @@ def student(path, store, **call):
     command = ["docker", "run", "--rm", "-i", "--network", "none", "--read-only", "--cap-drop", "ALL", "--user", "65534", "--memory", "256m", "--pids-limit", "64",
                "-v", f"{host}:/host.py:ro", "-v", f"{path}:/memory.py:ro", "python:3.12-slim", "python", "-I", "/host.py", "/memory.py"] if LOCKED else [sys.executable, "-I", host, path]
     p = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True, env={"PATH": os.environ["PATH"], "HOME": os.environ["HOME"]} if LOCKED else {"PATH": "/usr/bin:/bin"})
-    timer = threading.Timer(300, p.kill); timer.start(); asks = 5
+    timer = threading.Timer(3600 if LOCAL else 300, p.kill); timer.start(); asks = 5
     def send(m): p.stdin.write(json.dumps(m) + "\n"); p.stdin.flush()
     try:
         send(call)
@@ -87,7 +89,7 @@ if __name__ == "__main__":
     if how.endswith(".py") and os.path.getsize(how) > 2_500: raise SystemExit("memory.py is over 2,500 characters. Make it simpler.")
     if missing := [k for k in ("LLM_URL", "LLM_KEY", "LLM_MODEL") if not os.environ.get(k)]: raise SystemExit("Set " + ", ".join(missing) + " first. See the README.")
     began, shops = time.time(), json.load(open(a.shops))
-    print(f"{len(shops)} shops, six days, ten customers a day. This takes about a minute.", flush=True)
+    print(f"{len(shops)} shops, six days, ten customers a day. This takes about a minute, or 3 to 5 on Kaggle.", flush=True)
     with Pool(4 if LOCKED else 8) as open_shops, Pool(12 if LOCKED else 40) as workers: log = [r for part in open_shops.map(lambda s: play(s[0], s[1], how, workers), enumerate(shops, 1)) for r in part]
     rate = lambda rows: round(100 * sum(r["correct"] for r in rows) / len(rows))
     for d in range(1, 7): v = rate([r for r in log if r["day"] == d]); print(f"day {d}  {'#' * (v // 2):<50} {v}%" + ("   some rules changed" if d == CHANGE else ""))

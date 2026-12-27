@@ -3,11 +3,12 @@ import csv, glob, json, os, re, sys, time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
-from agent import HERE, instruction_of, ready, run
+from agent import LOCAL, instruction_of, run
+from box import HERE, ready
 from frozen import Student, notes_from, remember
 
 AREAS = {"E5": "Research", "E6": "Email and calendar"}
-TRIES = {"dev": 2, "hidden": 5}  # how many times the agent does each task: 36 tries for practice, 60 hidden
+TRIES = {"dev": 1 if LOCAL else 2, "hidden": 5}  # how many times the agent does each task: 36 tries for practice (18 on Kaggle, which is slower), 60 hidden
 
 def exam(split):
     """Tasks 4 to 6 of each family. Families 1 to 3 are the practice exam; faculty keep 4 and 5 for the hidden one."""
@@ -31,7 +32,7 @@ def summary(results):
         out += ["", "Advice it got: " + (advice[:300] + ("..." if len(advice) > 300 else "") or "none")]
     return "\n".join(out) + "\n"
 
-def score(split, path, workers=6):
+def score(split, path, workers=8 if LOCAL else 6):
     memory, tasks, done = None, exam(split), []
     if not tasks: raise SystemExit("No tasks found. Delete the tasks folder and run ./setup.sh again.")
     if path:
@@ -47,7 +48,7 @@ def score(split, path, workers=6):
         done.append(result["passed"])
         print(f"{len(done):3} of {len(tasks)}  {'pass' if result['passed'] else 'fail'}  {task[1]}", flush=True)
         return result
-    print(f"Sitting the exam: {len(tasks)} tries, about {round(len(tasks) / 7)} minutes...", flush=True)
+    print(f"Sitting the exam: {len(tasks)} tries, about {"15 to 25" if LOCAL else round(len(tasks) / 7)} minutes...", flush=True)
     try:
         with ThreadPoolExecutor(workers) as pool: return list(pool.map(one, tasks))
     finally:
@@ -65,10 +66,12 @@ if __name__ == "__main__":
     for area, passed in areas.items(): print(f"{area:22}{sum(passed):3} of {len(passed)}")
     total, cost = sum(r["passed"] for r in results), sum(r["cost"] for r in results)
     print(f"{'SCORE':22}{total:3} of {len(results)} = {100 * total / len(results):.0f}%   ({time.time() - started:.0f} s, ${cost:.2f})")
+    checks = 100 * sum(sum(c["passed"] for c in r["checks"]) / max(1, len(r["checks"])) for r in results) / len(results)
+    print(f"{'Checks passed':22}{checks:.0f}%   a try passes only if all its checks do")
     json.dump([r for r in results if not r["passed"]], open("mistakes.json", "w"), indent=1)
     open("mistakes.md", "w").write(summary(results))
     new = not os.path.exists("experiments.csv")
     with open("experiments.csv", "a", newline="") as f:
-        if new: csv.writer(f).writerow(["when", "exam", "change", "passed", "of", *areas, "cost"])
-        csv.writer(f).writerow([f"{datetime.now():%Y-%m-%d %H:%M}", split, change, total, len(results), *(sum(v) for v in areas.values()), round(cost, 3)])
+        if new: csv.writer(f).writerow(["when", "exam", "change", "passed", "of", *areas, "cost", "checks %"])
+        csv.writer(f).writerow([f"{datetime.now():%Y-%m-%d %H:%M}", split, change, total, len(results), *(sum(v) for v in areas.values()), round(cost, 3), round(checks)])
     print("Read mistakes.md for why tasks failed, and mistakes.json for everything the agent did. Every run is logged in experiments.csv.")
