@@ -5,10 +5,11 @@ a score to beat. They all use [AmpUp Memory](https://github.com/A79-ai/ampup-mem
 
 | Project | What the AI does | You need | One score takes |
 |---|---|---|---|
+| [shop-slot](shop-slot) | Answers a returns desk with one tiny memory slot, 100 tokens long | Python, or just a free Kaggle account | Under a minute and 2 cents, or 4 minutes free on Kaggle |
 | [shop-helper](shop-helper) | Learns a shop's secret return rules from its manager | Python | Under a minute, under 10 cents |
 | [office-tasks](office-tasks) | Checks citations, compares sources and sorts email, then sits a harder exam | Python and Docker | 5 to 10 minutes, 35 to 60 cents |
 
-**New here? Start with [shop-helper](shop-helper).** You'll see a score in a few minutes.
+**New here? Start with [shop-slot](shop-slot).** You can run it free, with no key.
 
 ## How every project works
 
@@ -21,7 +22,8 @@ You only change `memory.py`. The AI, the tasks and the scorer stay the same for 
 
 ## The key you need
 
-You need one key, from [OpenRouter](https://openrouter.ai). It pays for the AI model, Claude Haiku 5.5. If you're on a course, ask your
+The free Kaggle version of [shop-slot](shop-slot) needs no key. Everything else needs one key, from
+[OpenRouter](https://openrouter.ai). It pays for the AI: Qwen3 14B in shop-slot, Claude Haiku 5.5 in the other two. If you're on a course, ask your
 teacher first, as they may give you one.
 
 1. Sign in to OpenRouter and add a little credit.
@@ -32,7 +34,7 @@ AmpUp Memory runs on your own computer, so it needs no key and no account. Never
 
 ## For faculty
 
-Each project has a faculty guide: [shop-helper](shop-helper/FACULTY.md), [office-tasks](office-tasks/FACULTY.md). The hidden tests
+Each project has a faculty guide: [shop-slot](shop-slot/FACULTY.md), [shop-helper](shop-helper/FACULTY.md), [office-tasks](office-tasks/FACULTY.md). The hidden tests
 aren't in this repo. Ask AmpUp for them.
 
 ## Help and feedback

@@ -1,0 +1,3 @@
+ampup-memory==0.3.29
+ampup-memory-cli==0.2.50
+httpx==0.29.0
