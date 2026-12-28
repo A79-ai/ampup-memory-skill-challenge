@@ -20,56 +20,34 @@ Change one file, `memory.py`. It has two functions:
 
 ## Set up
 
-**No key or payment card?** Use [kaggle.ipynb](kaggle.ipynb) instead. It runs on Kaggle's free GPU, with a smaller AI (Qwen3 14B). Make a
-Kaggle account, verify your phone number, create a notebook, choose **File > Import Notebook** and follow the steps in it. You need
-nothing else from this section, but compare your scores with [the free AI's table](#scores-with-the-free-ai).
+Everything runs in your browser on Kaggle's free GPU. You don't need a key, a payment card or a powerful computer.
 
-To work on your own computer, you need Python 3.10 or newer, a Mac with an Apple chip (or Ubuntu 24.04), and [an OpenRouter key](../README.md#the-key-you-need).
+1. Download [kaggle.ipynb](kaggle.ipynb).
+2. Make a [Kaggle](https://www.kaggle.com) account and verify your phone number. Kaggle asks for this before it lends you a GPU.
+3. Create a notebook, choose **File > Import Notebook** and pick the file. If Kaggle says your settings have changed, choose **OK**.
+4. Follow the steps in the notebook, from top to bottom.
 
-```bash
-cd shop-helper
-./setup.sh && source .venv/bin/activate
-export LLM_URL=https://openrouter.ai/api/v1
-export LLM_KEY=paste-your-key-here
-export LLM_MODEL=anthropic/claude-haiku-5.5
-python score.py --no-memory      # the score to beat first
-python score.py "starter"        # memory.py as it comes
-```
+Kaggle runs one GPU notebook at a time, so stop any other session first. It can take a while to find you a free GPU, and the set-up step then takes 5 to 10 minutes. After that, a score takes 3 to 5 minutes.
 
-A score takes under a minute and costs less than 10 cents. Then open `mistakes.md`: it shows each customer the AI got wrong, the
-right answer, and what your memory told it. Change one thing in `memory.py` and score again. `experiments.csv` keeps every score.
+After each score, open `mistakes.md`. It shows each customer the AI got wrong, the right answer, and what your memory told it. Change one
+thing in `memory.py` and score again. `experiments.csv` keeps every score. Download both files before you leave, because Kaggle may clear them.
 
 ## Scores to beat
 
-| Version | Practice shops | Hidden shops |
+| Version | Practice shops, on Kaggle | Hidden shops |
 |---|---|---|
-| No memory | 15% | 12% |
-| `memory.py` as it comes | 22% | 20% |
-| Five answers an AI wrote from one prompt, average | 38% | 40% |
-| The best of those five | 57% | 58% |
-| The AI is told every rule | 88% | 86% |
+| No memory | 18% | 18% |
+| `memory.py` as it comes | 31% | 29% |
+| The best answer we tried on this AI | 34% | 34% |
+| The AI is told every rule | 52% | 53% |
 
-These scores are with Claude Haiku 5.5.
+**This one is hard.** The AI is small, so even with every rule in front of it, it's right only about half the time. Try [shop-slot](../shop-slot)
+first. Our best answer here came from a single AI prompt, so there's plenty of room to beat us.
 
-### Scores with the free AI
+The AI isn't good at writing rules. Check what `ask()` gives you before you save it.
 
-The Kaggle notebook uses Qwen3 14B, which is weaker, so even a perfect memory scores lower.
-
-| Version | Practice shops, on Kaggle | Practice shops, paid | Hidden shops, paid |
-|---|---|---|---|
-| No memory | 18% | 16% | 18% |
-| `memory.py` as it comes | 31% | 31% | 29% |
-| The best one-prompt answer from the table above | 34% | 46% | 34% |
-| The AI is told every rule | 52% | 54% | 53% |
-
-"Paid" is the same AI on OpenRouter. Kaggle runs a compressed copy of it. Both answer customers equally well, but the copy is worse at writing
-rules, so code that uses `ask()` can score much lower there, as the third row shows.
-
-**Code that suits one AI may not suit the other.** One of our own answers got 55% on the hidden shops with Claude, but only 14% on the
-practice shops with Qwen. Pick one AI and stay with it.
-
-You're graded on hidden shops, which have some kinds of rule you won't see in practice. Scores move by a few points from run to run,
-so score a small gain again before you trust it.
+You're graded on hidden shops, which have some kinds of rule you won't see in practice. Your teacher runs that part. Scores move by a few points
+from run to run, so score a small gain again before you trust it.
 
 ## Rules
 

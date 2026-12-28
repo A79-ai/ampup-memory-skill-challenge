@@ -3,13 +3,12 @@
 Small projects where you give an AI a memory and watch it learn from its mistakes. Each folder is one project, with its own set-up and
 a score to beat. They all use [AmpUp Memory](https://github.com/A79-ai/ampup-memory).
 
-| Project | What the AI does | You need | One score takes |
-|---|---|---|---|
-| [shop-slot](shop-slot) | Answers a returns desk with one tiny memory slot, 100 tokens long | Python, or just a free Kaggle account | Under a minute and 2 cents, or 4 minutes free on Kaggle |
-| [shop-helper](shop-helper) | Learns a shop's secret return rules from its manager | Python, or just a free Kaggle account | Under a minute, under 10 cents, or 3 to 5 minutes free on Kaggle |
-| [office-tasks](office-tasks) | Checks citations, compares sources and sorts email, then sits a harder exam | Python and Docker, or just a free Kaggle account | 5 to 10 minutes and 35 to 60 cents, or about 15 to 25 minutes free on Kaggle |
+| Project | What the AI does | Good to know |
+|---|---|---|
+| [shop-slot](shop-slot) | Answers a returns desk with one tiny memory slot, 100 tokens long | **Start here.** Better memory code clearly raises the score. About 4 minutes a score |
+| [shop-helper](shop-helper) | Learns a shop's secret return rules from its manager | Harder. 3 to 5 minutes a score |
 
-**New here? Start with [shop-slot](shop-slot).** You can run it free, with no key.
+Both run in your browser on [Kaggle](https://www.kaggle.com)'s free GPU. **You don't need a key or a payment card**, just a Kaggle account with a verified phone number.
 
 ## How every project works
 
@@ -20,22 +19,10 @@ a score to beat. They all use [AmpUp Memory](https://github.com/A79-ai/ampup-mem
 
 You only change `memory.py`. The AI, the tasks and the scorer stay the same for everyone.
 
-## The key you need
-
-Every project has a free Kaggle notebook that needs no key. To work on your own computer, you need one key, from
-[OpenRouter](https://openrouter.ai). It pays for the AI: Qwen3 14B in shop-slot, Claude Haiku 5.5 in the other two. If you're on a course, ask your
-teacher first, as they may give you one.
-
-1. Sign in to OpenRouter and add a little credit.
-2. Create an API key and give it a spending limit.
-3. Paste it on the `LLM_KEY` line when you follow a project's set-up.
-
-AmpUp Memory runs on your own computer, so it needs no key and no account. Never put your key in a file you share or commit.
-
 ## For faculty
 
-Each project has a faculty guide: [shop-slot](shop-slot/FACULTY.md), [shop-helper](shop-helper/FACULTY.md), [office-tasks](office-tasks/FACULTY.md). The hidden tests
-aren't in this repo. Ask AmpUp for them.
+Each project has a faculty guide: [shop-slot](shop-slot/FACULTY.md), [shop-helper](shop-helper/FACULTY.md). Grading runs on your computer with a key of your
+own, and costs a few cents a team. The hidden tests aren't in this repo. Ask AmpUp for them.
 
 ## Help and feedback
 

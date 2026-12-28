@@ -2,14 +2,23 @@
 
 Students improve one file, `memory.py`, on 8 practice shops. You grade it on 12 hidden shops.
 
+Students practise for free with `kaggle.ipynb`. They need a Kaggle account with a verified phone number, and no key. Only you need a key, for grading,
+so that every team is graded on the same AI service.
+
 ## Before the course
 
-1. Follow [Set up](README.md#set-up) in your own copy, and install and start Docker. Keep this copy for grading.
+1. Get a copy of this folder for grading, on a Mac with an Apple chip or Ubuntu 24.04. You need Python 3.10 or newer, and Docker running.
 2. Ask AmpUp for `hidden.json` and put it in this folder. Don't share it with students.
-3. Check that grading works: `python grade.py memory.py` should give the starter about 41%.
-4. Decide who pays for the AI. A practice score costs about 2 cents, so a key with a $3 limit gives a team over 100 tries.
-   OpenRouter lets you make one key per team, each with its own limit. Teams can also practise for free with `kaggle.ipynb`, with no
-   key. In our one test there, six answers scored within 2 points of the paid service, at about 4 minutes a score. You still need a key for grading, so that every team is graded on the same AI service.
+3. Get a key from [OpenRouter](https://openrouter.ai), which runs the same AI (Qwen3 14B), and give it a spending limit. Grading a team costs about 3 cents.
+4. Check that grading works. The starter should get about 41%:
+
+   ```bash
+   ./setup.sh && source .venv/bin/activate
+   export LLM_KEY=paste-your-key-here
+   python grade.py memory.py
+   ```
+
+Scores on Kaggle were within 2 points of the paid service for the six answers we tried.
 
 ## Grade a team
 
@@ -61,7 +70,6 @@ tried, and over 72% beats us.
 
 ## Not tested
 
-Grading was run only on an Apple silicon Mac. Scoring was run there and on Kaggle,
-where we used our own test notebook. It has the same setup, scorer and warm-up as `kaggle.ipynb`, but nobody has clicked through that one yet. Your own Ubuntu or Windows computer hasn't been tried for this project.
+Grading was run only on an Apple silicon Mac. Ubuntu and Windows haven't been tried. No student has tried this project yet.
 
 If OpenRouter stops offering the model, change `MODEL` near the top of `score.py` for everyone, and expect different scores.

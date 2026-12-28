@@ -40,51 +40,41 @@ Your code starts fresh every time it's called, so variables are lost. `memory` i
 
 ## Set up
 
-**No key or payment card?** Use [kaggle.ipynb](kaggle.ipynb) instead, which runs the same AI on Kaggle's free GPU. Make a Kaggle account,
-verify your phone number, create a notebook, choose **File > Import Notebook** and follow the steps in it. A score takes
-about 4 minutes. In our test, scores there were within 2 points of the paid service. You need nothing else from this section.
+Everything runs in your browser on Kaggle's free GPU. You don't need a key, a payment card or a powerful computer.
 
-To work on your own computer, you need Python 3.10 or newer, and a Mac with an Apple chip or Ubuntu 24.04.
+1. Download [kaggle.ipynb](kaggle.ipynb).
+2. Make a [Kaggle](https://www.kaggle.com) account and verify your phone number. Kaggle asks for this before it lends you a GPU.
+3. Create a notebook, choose **File > Import Notebook** and pick the file. If Kaggle says your settings have changed, choose **OK**.
+4. Follow the steps in the notebook, from top to bottom.
 
-You also need a key from [OpenRouter](https://openrouter.ai), which runs the AI (Qwen3 14B). If you're on a course, ask your teacher
-first, as they may give you one. AmpUp Memory runs on your own computer, so it needs no key and no account.
+Kaggle runs one GPU notebook at a time, so stop any other session first. It can take a while to find you a free GPU, and the set-up step then takes 5 to 10 minutes. After that, a score takes about 4 minutes.
 
-```bash
-./setup.sh && source .venv/bin/activate
-export LLM_KEY=paste-your-key-here
-python try_memory.py             # a one-minute warm-up: add, search and forget
-python score.py --no-memory      # the score to beat first
-python score.py "starter"        # memory.py as it comes
-```
-
-Read `try_memory.py` before you go on. It uses AmpUp Memory as you would in a project of your own. In the exercise, `memory` works the
-same way, with two differences: the scorer checks every note, and each search result also has the `day` the note was last saved.
-
-A score usually takes under a minute, or a few minutes when the AI service is busy, and costs about 2 cents. Never put your key in a file you share.
+The notebook starts with a warm-up where you add, search and forget notes yourself. In the exercise, `memory` works the same way, with two
+differences: the scorer checks every note, and each search result also has the `day` the note was last saved.
 
 ## Improve your score
 
 1. Open `mistakes.md`. It shows each customer the AI got wrong, the right answer, and what was in the memory slot.
 2. Ask why. Was the right case never saved, not found, pushed out by worse notes, or there but ignored?
-3. Change one thing in `memory.py`.
-4. Score again, with a few words on what you changed: `python score.py "newest notes first"`.
+3. Change one thing in the `memory.py` cell and run it.
+4. Score again, with a few words on what you changed: `!python score.py "newest notes first"`.
 
-`experiments.csv` keeps every score. Hand it in with your code.
+`experiments.csv` keeps every score. Download it with your `memory.py` before you leave, because Kaggle may clear both. You hand in the two files.
 
 ## Scores to beat
 
-| Version | Practice shops | Hidden shops |
+| Version | Practice shops, on Kaggle | Hidden shops |
 |---|---|---|
-| No memory | 16% | 21% |
-| `memory.py` as it comes | 44% | 41% |
+| No memory | 18% | 21% |
+| `memory.py` as it comes | 43% | 41% |
 | 43 answers an AI wrote from one prompt, average | | 47% |
-| The best of those 43 | 56% | 63% |
-| Our own best, improved step by step | 78% | 72% |
-| Notes picked by someone who knows the right answer | 88% | 88% |
+| The best of those 43 | 54% | 63% |
+| Our own best, improved step by step | 76% | 72% |
+| Notes picked by someone who knows the right answer | 86% | 88% |
 
-You're graded on hidden shops, which have some kinds of rule you won't see in practice.
+You're graded on hidden shops, which have some kinds of rule you won't see in practice. Your teacher runs that part.
 
-Try `python score.py --told-the-rules` too. It hands the AI the shop's whole rulebook and still gets only about half right. A few well-chosen memories
+Try `!python score.py --told-the-rules` too. It hands the AI the shop's whole rulebook and still gets only about half right. A few well-chosen memories
 beat it.
 
 The same code can score a few points higher or lower when you run it again, because AmpUp Memory may put notes that match about as well in
